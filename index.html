@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="fi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>päivä shorts</title>
+<style>
+:root{box-sizing:border-box;color-scheme:dark;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+html,body{height:100%;margin:0;background:#0b0b0b;color:#fff;font:16px/1.4 -apple-system,system-ui,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;overflow:hidden}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;display:block}
+.wrap{height:100%;display:flex;align-items:center;justify-content:center;gap:14px}
+.stage{position:relative;width:100%;max-width:520px;height:100%;overflow:hidden;background:#000;--sb:#fff;--st:#111;--sm:#666}
+.stage[data-th="dark"]{--sb:#1b1b1b;--st:#f2f2f2;--sm:#9a9a9a}
+.nv{display:none;flex-direction:column;gap:10px}
+.nv button{width:44px;height:44px;border-radius:50%;background:#222;display:flex;align-items:center;justify-content:center}
+@media(min-width:900px){.stage{max-width:430px;height:min(94%,900px);border-radius:30px;box-shadow:0 0 0 1px #2c2c2c}.nv{display:flex}}
+.feed{height:100%;overflow-y:scroll;scroll-snap-type:y mandatory;overscroll-behavior:contain;scrollbar-width:none}
+.feed::-webkit-scrollbar{display:none}
+.s{height:100%;scroll-snap-align:start;scroll-snap-stop:always;position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:112px 80px 34px 22px;overflow:hidden;user-select:none}
+.strip{position:absolute;left:0;top:0;bottom:0;width:7px}
+.k{align-self:flex-start;font-size:calc(13px*var(--fs));font-weight:700;border:1.5px solid currentColor;border-radius:99px;padding:3px 12px;margin-bottom:14px}
+.s h2{font-size:calc(clamp(28px,8vw,40px)*var(--fs));line-height:1.06;font-weight:900;letter-spacing:-.025em;margin:0 0 14px}
+.s p{font-size:calc(17px*var(--fs));line-height:1.4;margin:0 0 14px;opacity:.93}
+.m{font-size:calc(13px*var(--fs));opacity:.75;margin-bottom:14px}
+.acts{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.more{font-weight:800;font-size:15px;padding:11px 18px;border-radius:99px;background:currentColor}
+.more span{color:var(--c)}
+.src{font-weight:700;font-size:14px;color:inherit;text-decoration:none;border:1.5px solid currentColor;border-radius:99px;padding:9px 14px;display:inline-flex;gap:6px;align-items:center}
+.src svg{width:16px;height:16px}
+.rail{position:absolute;right:8px;bottom:34px;display:flex;flex-direction:column;gap:20px;align-items:center}
+.rail button{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:12px;font-weight:700;width:56px}
+.rail button.on svg{fill:currentColor}
+.rail .lk.on{color:#ff3b6b}
+.bar{position:absolute;left:0;right:0;top:0;z-index:5;padding:calc(10px + env(safe-area-inset-top,0px)) 0 14px;background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,0))}
+.hd{display:flex;align-items:center;gap:10px;padding:0 16px 8px;color:#fff}
+.logo{font-weight:900;font-size:22px;letter-spacing:-.04em;flex:1}
+.cnt{font-size:13px;font-weight:700;opacity:.85}
+.pill{font-size:13px;font-weight:800;border:1.5px solid #fff;border-radius:99px;padding:3px 10px}
+.av{width:34px;height:34px;border-radius:50%;background:#fff;color:#111;font-weight:900;display:flex;align-items:center;justify-content:center}
+.tabs{display:flex;gap:6px;overflow-x:auto;padding:0 14px;scrollbar-width:none;color:#fff}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;padding:6px 12px;border-radius:99px;font-size:14px;font-weight:700;opacity:.8}
+.tabs button.on{background:#fff;color:#000;opacity:1}
+.sheet,.prof{position:absolute;left:0;right:0;background:var(--sb);color:var(--st);z-index:20;transition:transform .25s}
+.sheet{bottom:0;border-radius:22px 22px 0 0;padding:20px 22px calc(26px + env(safe-area-inset-bottom,0px));transform:translateY(105%);max-height:82%;overflow:auto}
+.sheet.open{transform:none}
+.sheet h3{font-size:calc(24px*var(--fs));line-height:1.12;font-weight:900;margin:6px 0 12px;letter-spacing:-.02em}
+.sheet p{font-size:calc(17px*var(--fs));line-height:1.55;margin:0 0 12px}
+.sheet .src{color:var(--st)}
+.x{float:right;font-size:20px;color:var(--st)}
+.cm{border-top:1px solid #8884;margin-top:16px;padding-top:12px}
+.cm div{padding:8px 0;font-size:15px}.cm b{font-size:13px;color:var(--sm)}
+.cm textarea,.prof input[type=text]{width:100%;font:inherit;border:1px solid #8886;border-radius:10px;padding:10px;background:transparent;color:var(--st)}
+.cm .post{margin-top:8px;font-weight:800;background:var(--st);color:var(--sb);border-radius:99px;padding:9px 18px}
+.prof{top:0;bottom:0;transform:translateX(105%);overflow:auto;padding:calc(18px + env(safe-area-inset-top,0px)) 20px 40px}
+.prof.open{transform:none}
+.prof h3{margin:22px 0 8px;font-size:15px;color:var(--sm)}
+.big{display:flex;align-items:center;gap:14px;margin-top:10px}
+.big .av{width:64px;height:64px;font-size:28px;background:var(--st);color:var(--sb)}
+.stats{display:flex;gap:10px;margin:16px 0}
+.stats div{flex:1;border:1px solid #8886;border-radius:14px;padding:10px;text-align:center;font-size:13px;color:var(--sm)}
+.stats b{display:block;font-size:22px;color:var(--st)}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg button{border:1.5px solid #8888;border-radius:99px;padding:7px 14px;font-weight:700;font-size:14px}
+.seg button.on{background:var(--st);color:var(--sb);border-color:var(--st)}
+.li{display:block;width:100%;text-align:left;padding:10px 0;border-bottom:1px solid #8883;font-weight:700}
+.li small{display:block;color:var(--sm);font-weight:400}
+.heart{position:absolute;left:50%;top:50%;width:110px;height:110px;margin:-55px;color:#ff3b6b;fill:#ff3b6b;pointer-events:none;opacity:0;z-index:8;stroke:none}
+.heart.go{animation:hb .7s ease-out}
+@keyframes hb{0%{opacity:0;transform:scale(.4)}25%{opacity:1;transform:scale(1.15)}100%{opacity:0;transform:scale(1)}}
+.toast{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);background:rgba(0,0,0,.85);color:#fff;padding:10px 18px;border-radius:99px;font-size:14px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .2s;z-index:30}
+.toast.on{opacity:1}
+@media(prefers-reduced-motion:reduce){.heart.go{animation:none;opacity:1}.sheet,.prof{transition:none}}
+button:focus-visible,a:focus-visible,textarea:focus-visible,input:focus-visible{outline:2px solid #fff;outline-offset:2px}
+</style></head><body>
+<div class="wrap"><div class="stage" id="stage">
+<div class="bar"><div class="hd"><span class="logo">päivä</span><span class="cnt" id="cnt"></span><button class="pill" data-lang="1" id="lg"></button><button class="av" data-p="1" id="av" aria-label="Profile"></button></div><div class="tabs" id="tabs"></div></div>
+<div class="feed" id="feed"></div>
+<div class="sheet" id="sheet"></div>
+<div class="prof" id="prof"></div>
+</div>
+<div class="nv"><button data-nav="-1" aria-label="Up"><svg viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></svg></button><button data-nav="1" aria-label="Down"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></button></div></div>
+<div class="toast" id="toast"></div>
+<script>
+var T={fi:{all:"Kaikki",domestic:"Kotimaa",sport:"Urheilu",tech:"Tekniikka",security:"Turvallisuus",weather:"Sää",top:"Pääuutiset",popular:"Luetuimmat",read:"Lue koko juttu",src:"Lähde",open:"Avaa lähde",like:"Tykkää",save:"Tallenna",share:"Jaa",cm:"Kommentit",post:"Julkaise",cmph:"Kirjoita kommentti",you:"Sinä",prof:"Profiili",name:"Nimesi",liked:"Tykätyt",saved:"Tallennetut",lang:"Kieli",theme:"Teema",tc:"Värikortit,Tumma,Vaalea",pal:"Värit",pals:"Kirkas,Pastelli,Maa",size:"Tekstin koko",color:"Tekstin väri",cols:"Auto,Valkoinen,Musta,Keltainen",none:"Ei vielä mitään",copied:"Linkki kopioitu",back:"Sulje",reset:"Tyhjennä tiedot",nocm:"Ei kommentteja vielä.",note:"Uutiset päivittyvät automaattisesti. Jos kuvaa ei ole, kortti käyttää väriä.",anon:"Vieras"},
+en:{all:"All",domestic:"Domestic",sport:"Sport",tech:"Tech",security:"Security",weather:"Weather",top:"Top stories",popular:"Most read",read:"Read the story",src:"Source",open:"Open source",like:"Like",save:"Save",share:"Share",cm:"Comments",post:"Post",cmph:"Write a comment",you:"You",prof:"Profile",name:"Your name",liked:"Liked",saved:"Saved",lang:"Language",theme:"Theme",tc:"Color cards,Dark,Light",pal:"Colors",pals:"Bright,Pastel,Earth",size:"Text size",color:"Text color",cols:"Auto,White,Black,Yellow",none:"Nothing here yet",copied:"Link copied",back:"Close",reset:"Clear data",nocm:"No comments yet.",note:"News updates automatically. If a story has no photo, the card uses a color.",anon:"Guest"}};
+var N=[
+{id:1,c:"weather",src:"Yle News",u:"https://yle.fi/a/74-20259860",m:{fi:"1.12.",en:"1 Dec"},
+ t:{fi:"Joulukuu alkoi leutona ja märkänä",en:"December starts mild and wet"},s:{fi:"Etelässä lämpötila voi nousta jopa seitsemään asteeseen.",en:"Temperatures in the south could reach 7 degrees Celsius."},l:{fi:"Yle Uutisten mukaan joulukuun alku on tavallista leudompi ja sateinen. Tarkemmat ennusteet löytyvät lähteestä.",en:"According to Yle News, the first days of December are milder and wetter than usual. See the source for detailed forecasts."}},
+{id:2,c:"sport",src:"Svenska Yle",u:"https://yle.fi/a/7-10108062",m:{fi:"Joulukuu",en:"December"},
+ t:{fi:"Salibandyn miesten MM-kisat alkavat Tampereella",en:"Men’s floorball World Championships begin in Tampere"},s:{fi:"Suomi puolustaa kultaa kotikentällä, ja kisat pelataan 5.–13. joulukuuta.",en:"Finland defends gold on home turf, with games from 5 to 13 December."},l:{fi:"Lohkovaiheessa Suomen vastustajat ovat Sveitsi, Norja ja Latvia. Avausottelu on 5. joulukuuta Sveitsiä vastaan.",en:"In the group stage Finland faces Switzerland, Norway and Latvia. The opener against Switzerland is on 5 December."}},
+{id:3,c:"tech",src:"Tekniikan Maailma",u:"https://tekniikanmaailma.fi/traficom-muistuttaa-tekoalysisallon-tekninen-merkinta-pakolliseksi-2-joulukuuta-alkaen-myos-vanhemmille-jarjestelmille/",m:{fi:"30.11.",en:"30 Nov"},
+ t:{fi:"Tekoälysisällön tekninen merkintä tulee pakolliseksi",en:"Technical labelling of AI content becomes mandatory"},s:{fi:"Traficom muistuttaa, että vaatimus koskee 2. joulukuuta alkaen myös vanhempia järjestelmiä.",en:"Traficom reminds that from 2 December the requirement also covers older systems."},l:{fi:"Ohjeet ja yksityiskohdat löytyvät Tekniikan Maailman jutusta ja Traficomin sivuilta.",en:"Guidance and details are in the Tekniikan Maailma article and on Traficom’s website."}},
+{id:4,c:"domestic",src:"Yle News",u:"https://yle.fi/a/74-20256634",m:{fi:"Marraskuu",en:"November"},
+ t:{fi:"Suomeen rakennetaan 83 kilometrin aita afrikkalaisen sikaruton vuoksi",en:"Finland builds an 83 km fence over African swine fever"},s:{fi:"Aita rajoittaa tautia villisioissa. Rakennustyöt alkavat joulukuussa ja kestävät noin kolme kuukautta.",en:"The fence aims to contain the disease in wild boar. Construction starts in December and takes about three months."},l:{fi:"Lisätiedot hankkeesta ja sen sijainnista löytyvät Yle Uutisten jutusta.",en:"More about the project and its location is in the Yle News article."}},
+{id:5,c:"security",src:"Militarnyi",u:"https://militarnyi.com/en/news/sweden-lacks-sufficient-forces-to-help-finland-recruiting-just-over-half-of-the-required-number-so-far/",m:{fi:"2.12.",en:"2 Dec"},
+ t:{fi:"Lapland Steel 26 -harjoitus jatkuu Rovajärvellä",en:"Exercise Lapland Steel 26 continues at Rovajärvi"},s:{fi:"Harjoitus kestää 4. joulukuuta asti, ja mukana on noin 1 650 sotilasta neljästä maasta.",en:"The exercise runs until 4 December, with about 1,650 troops from four countries."},l:{fi:"Mukana ovat joukot Ruotsista, Suomesta, Britanniasta ja Ranskasta. Lähde käsittelee myös Ruotsin joukkojen värväystä.",en:"Troops from Sweden, Finland, the UK and France take part. The source also covers Sweden’s troop recruitment."}},
+{id:6,c:"sport",src:"Yle News",u:"https://yle.fi/t/18-64716/en",m:{fi:"20.11.",en:"20 Nov"},
+ t:{fi:"Suomen jalkapallomaajoukkue erotti päävalmentaja Jacob Friisin",en:"Finland sacks national football team head coach Jacob Friis"},s:{fi:"Uutinen julkaistiin Yle Newsin sivulla 20. marraskuuta.",en:"The news was published on Yle News on 20 November."},l:{fi:"Tarkemmat perustelut ja jatko löytyvät Yle Newsin jutusta.",en:"For the reasons and what comes next, see the Yle News story."}},
+{id:7,c:"domestic",src:"Maaseudun Tulevaisuus",u:"https://www.maaseuduntulevaisuus.fi/metsa/93ef54ba-dffa-4c41-88fe-7506438f204f",m:{fi:"30.11.",en:"30 Nov"},
+ t:{fi:"Ensi vuoden kalastonhoitomaksun myynti alkoi",en:"Sales of next year’s fishing management fee have started"},s:{fi:"Maksun voi hoitaa myös Epassilla.",en:"You can also pay with Epassi."},l:{fi:"Maksuohjeet löytyvät Maaseudun Tulevaisuuden jutusta.",en:"Payment instructions are in the Maaseudun Tulevaisuus article."}}];
+var R=null;
+function norm(x){return {id:x.id,c:x.c,src:x.src,u:x.u,img:x.img,m:{fi:x.m,en:x.m},t:{fi:x.t,en:x.t},s:{fi:x.s,en:x.s},l:{fi:"",en:""}}}
+function cur(){return R&&R[D.lang]&&R[D.lang].length?R[D.lang].map(norm):N}
+function pool(){var a=N.slice();if(R)["fi","en"].forEach(function(l){(R[l]||[]).forEach(function(x){a.push(norm(x))})});return a}
+function catsList(){var a=["all"];cur().forEach(function(n){if(a.indexOf(n.c)<0)a.push(n.c)});return a}
+var PAL={0:[["#e6342a","#1f3df0","#f2b705","#0f7b5f","#7b2d8e","#00829b","#ff6b3d"],["#fff","#fff","#111","#fff","#fff","#fff","#fff"]],1:[["#ffb4a8","#a9b8ff","#ffe08a","#9fe0c6","#d9b3f0","#9ad7e6","#ffc3a0"],["#2b1210"]],2:[["#6b4f3a","#3d5a4c","#a0522d","#2f4858","#8a6f47","#4a5d23","#5b3a4a"],["#fff"]]};
+var D={lang:"fi",theme:0,pal:0,size:1,tc:0,name:"",liked:{},saved:{},cm:{}};
+var cat="all",openId=0,lastTap=0;
+var SZ=[.9,1,1.2,1.4];
+try{var r=JSON.parse(localStorage.getItem("paiva-v2"));if(r)for(var k in r)D[k]=r[k]}catch(e){}
+function sv(){try{localStorage.setItem("paiva-v2",JSON.stringify(D))}catch(e){}}
+var $=function(i){return document.getElementById(i)};
+function L(k){return T[D.lang][k]}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function toast(t){var e=$("toast");e.textContent=t;e.className="toast on";setTimeout(function(){e.className="toast"},1300)}
+var IC={lk:'<svg viewBox="0 0 24 24"><path d="M12 20.5S3.5 15 3.5 8.9A4.4 4.4 0 0 1 12 7.2a4.4 4.4 0 0 1 8.5 1.7C20.5 15 12 20.5 12 20.5z"/></svg>',cm:'<svg viewBox="0 0 24 24"><path d="M12 4C7.6 4 4 7 4 10.8c0 2.1 1.1 4 2.9 5.2L6 20l4-2.1c.6.1 1.3.2 2 .2 4.4 0 8-3 8-6.8S16.4 4 12 4z"/></svg>',sv:'<svg viewBox="0 0 24 24"><path d="M12 3.5l2.5 5.2 5.7.8-4.1 4 1 5.7-5.1-2.7-5.1 2.7 1-5.7-4.1-4 5.7-.8z"/></svg>',sh:'<svg viewBox="0 0 24 24"><path d="M21 3L3 10.5l6.5 2.5L12 20z M9.5 13L21 3"/></svg>',lnk:'<svg viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>'};
+function style(i){var th=+D.theme,p=PAL[D.pal],bg,fg,ac=PAL[0][0][i%7];
+ if(th==0){bg=p[0][i%7];fg=p[1][i%p[1].length]}else if(th==1){bg="#121212";fg="#fff"}else{bg="#f7f6f2";fg="#111"}
+ var o=[null,"#fff","#111","#ffd84d"][D.tc];if(o)fg=o;
+ return{bg:bg,fg:fg,ac:ac,strip:th!=0}}
+function items(){return cur().filter(function(n){return cat=="all"||n.c==cat})}
+function render(keep){
+ var f=$("feed"),idx=keep?Math.round(f.scrollTop/f.clientHeight):0,a=items(),st=$("stage");
+ st.style.setProperty("--fs",SZ[D.size]);st.dataset.th=D.theme==1?"dark":"light";
+ if(catsList().indexOf(cat)<0)cat="all";$("tabs").innerHTML=catsList().map(function(c){return '<button data-c="'+c+'" class="'+(c==cat?'on':'')+'">'+(T[D.lang][c]||c)+'</button>'}).join("");
+ $("lg").textContent=D.lang.toUpperCase();$("av").textContent=(D.name||L("anon")).charAt(0).toUpperCase();
+ f.innerHTML=a.map(function(n,i){var s=style(i),im=n.img&&n.img.indexOf("https://")==0?n.img.replace(/["'()\s]/g,function(c){return "%"+c.charCodeAt(0).toString(16)}):"",lk=D.liked[n.id],sv_=D.saved[n.id],cn=(D.cm[n.id]||[]).length;
+  return '<section class="s" data-id="'+n.id+'" style="background:'+(im?'linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.78)),url(\''+im+'\') center/cover '+s.bg:s.bg)+';color:'+(im?'#fff':s.fg)+';--c:'+s.bg+'">'+(s.strip?'<span class="strip" style="background:'+s.ac+'"></span>':'')+'<svg class="heart" viewBox="0 0 24 24"><path d="M12 20.5S3.5 15 3.5 8.9A4.4 4.4 0 0 1 12 7.2a4.4 4.4 0 0 1 8.5 1.7C20.5 15 12 20.5 12 20.5z"/></svg><span class="k">'+(T[D.lang][n.c]||n.c)+'</span><h2>'+esc(n.t[D.lang])+'</h2><p>'+esc(n.s[D.lang])+'</p><div class="m">'+esc(n.src)+' · '+n.m[D.lang]+'</div><div class="acts"><button class="more" data-o="'+n.id+'"><span>'+L("read")+'</span></button><a class="src" href="'+n.u+'" target="_blank" rel="noopener noreferrer">'+IC.lnk+esc(n.src)+'</a></div><div class="rail"><button class="lk '+(lk?'on':'')+'" data-l="'+n.id+'" aria-label="'+L("like")+'">'+IC.lk+'<span>'+(lk?1:L("like"))+'</span></button><button data-o="'+n.id+'" aria-label="'+L("cm")+'">'+IC.cm+'<span>'+cn+'</span></button><button class="'+(sv_?'on':'')+'" data-s="'+n.id+'" aria-label="'+L("save")+'">'+IC.sv+'<span>'+L("save")+'</span></button><button data-sh="'+n.id+'" aria-label="'+L("share")+'">'+IC.sh+'<span>'+L("share")+'</span></button></div></section>'}).join("");
+ f.scrollTop=idx*f.clientHeight;count();
+}
+function count(){var f=$("feed"),a=items();$("cnt").textContent=(Math.round(f.scrollTop/f.clientHeight)+1)+" / "+a.length}
+$("feed").addEventListener("scroll",count);
+function byId(i){return pool().filter(function(n){return n.id==i})[0]}
+function sheet(id){var n=byId(id);openId=id;var c=D.cm[id]||[];
+ $("sheet").innerHTML='<button class="x" data-x="1" aria-label="'+L("back")+'">✕</button><div class="m" style="color:var(--sm)">'+(T[D.lang][n.c]||n.c)+' · '+n.m[D.lang]+'</div><h3>'+esc(n.t[D.lang])+'</h3><p>'+esc(n.s[D.lang])+'</p>'+(n.l[D.lang]?'<p>'+esc(n.l[D.lang])+'</p>':'')+'<a class="src" href="'+n.u+'" target="_blank" rel="noopener noreferrer">'+IC.lnk+L("open")+': '+esc(n.src)+'</a><div class="cm"><b>'+L("cm")+' ('+c.length+')</b>'+(c.length?c.map(function(x){return '<div><b>'+esc(x.a)+'</b><br>'+esc(x.t)+'</div>'}).join(""):'<div style="color:var(--sm)">'+L("nocm")+'</div>')+'<textarea id="cmt" rows="2" placeholder="'+L("cmph")+'"></textarea><button class="post" data-post="'+id+'">'+L("post")+'</button></div>';
+ $("sheet").className="sheet open"}
+function seg(key,opts,cur){return '<div class="seg">'+opts.map(function(o,i){return '<button data-k="'+key+'" data-v="'+i+'" class="'+(cur==i?'on':'')+'">'+o+'</button>'}).join("")+'</div>'}
+function list(map){var a=pool().filter(function(n){return map[n.id]});return a.length?a.map(function(n){return '<button class="li" data-j="'+n.id+'">'+esc(n.t[D.lang])+'<small>'+esc(n.src)+'</small></button>'}).join(""):'<div style="color:var(--sm);padding:8px 0">'+L("none")+'</div>'}
+function prof(){var nl=Object.keys(D.liked).filter(function(k){return D.liked[k]}).length,ns=Object.keys(D.saved).filter(function(k){return D.saved[k]}).length;
+ $("prof").innerHTML='<button class="x" data-x="1" aria-label="'+L("back")+'">✕</button><h2 style="margin:0">'+L("prof")+'</h2><div class="big"><div class="av">'+esc((D.name||L("anon")).charAt(0).toUpperCase())+'</div><input type="text" id="nm" placeholder="'+L("name")+'" value="'+esc(D.name)+'" maxlength="24"></div><div class="stats"><div><b>'+nl+'</b>'+L("liked")+'</div><div><b>'+ns+'</b>'+L("saved")+'</div></div><h3>'+L("lang")+'</h3><div class="seg"><button data-lang="fi" class="'+(D.lang=="fi"?'on':'')+'">Suomi</button><button data-lang="en" class="'+(D.lang=="en"?'on':'')+'">English</button></div><h3>'+L("theme")+'</h3>'+seg("theme",L("tc").split(","),D.theme)+(D.theme==0?'<h3>'+L("pal")+'</h3>'+seg("pal",L("pals").split(","),D.pal):'')+'<h3>'+L("size")+'</h3>'+seg("size",["A−","A","A+","A++"],D.size)+'<h3>'+L("color")+'</h3>'+seg("tc",L("cols").split(","),D.tc)+'<h3>'+L("liked")+'</h3>'+list(D.liked)+'<h3>'+L("saved")+'</h3>'+list(D.saved)+'<p style="font-size:13px;color:var(--sm);margin-top:24px">'+L("note")+'</p><button class="li" data-reset="1" style="color:#e0405a">'+L("reset")+'</button>';
+ $("prof").className="prof open"}
+function like(id,on){if(on&&D.liked[id])return;D.liked[id]=!D.liked[id];sv();render(true)}
+function burst(sec){var h=sec.querySelector(".heart");h.classList.remove("go");void h.getBoundingClientRect();h.classList.add("go")}
+function clamp(){var f=$("feed");return f}
+document.addEventListener("click",function(e){
+ var el=e.target.closest("[data-c],[data-o],[data-s],[data-l],[data-sh],[data-x],[data-p],[data-lang],[data-k],[data-j],[data-post],[data-reset],[data-nav]");
+ if(!el){var sec=e.target.closest(".s");if(sec&&!e.target.closest("a")){var t=Date.now();if(t-lastTap<320){var id=+sec.dataset.id;burst(sec);like(id,true)}lastTap=t}return}
+ var d=el.dataset;
+ if(d.c){cat=d.c;render()}
+ else if(d.o)sheet(+d.o);
+ else if(d.l)like(+d.l,false);
+ else if(d.s){D.saved[d.s]=!D.saved[d.s];sv();render(true);toast(D.saved[d.s]?L("save")+" ✓":"−")}
+ else if(d.sh){var n=byId(d.sh);if(navigator.share)navigator.share({title:n.t[D.lang],url:n.u}).catch(function(){});else{try{navigator.clipboard.writeText(n.u)}catch(x){}toast(L("copied"))}}
+ else if(d.x){$("sheet").className="sheet";$("prof").className="prof"}
+ else if(d.p)prof();
+ else if(d.lang){D.lang=d.lang=="1"?(D.lang=="fi"?"en":"fi"):d.lang;sv();render(true);if($("prof").className.indexOf("open")>-1)prof()}
+ else if(d.k){D[d.k]=+d.v;sv();render(true);prof()}
+ else if(d.j){$("prof").className="prof";cat="all";render();var f=$("feed"),ix=cur().map(function(n){return n.id}).indexOf(+d.j);if(ix<0)toast(L("none"));else f.scrollTop=ix*f.clientHeight}
+ else if(d.post){var v=$("cmt").value.trim();if(v){(D.cm[d.post]=D.cm[d.post]||[]).push({a:D.name||L("you"),t:v});sv();sheet(+d.post);render(true)}}
+ else if(d.reset){D.liked={};D.saved={};D.cm={};sv();render(true);prof()}
+ else if(d.nav){var g=$("feed");g.scrollBy({top:g.clientHeight*d.nav,behavior:"smooth"})}
+});
+document.addEventListener("input",function(e){if(e.target.id=="nm"){D.name=e.target.value;sv();$("av").textContent=(D.name||L("anon")).charAt(0).toUpperCase()}});
+document.addEventListener("keydown",function(e){var f=$("feed");if(e.key=="ArrowDown")f.scrollBy({top:f.clientHeight,behavior:"smooth"});if(e.key=="ArrowUp")f.scrollBy({top:-f.clientHeight,behavior:"smooth"});if(e.key=="Escape"){$("sheet").className="sheet";$("prof").className="prof"}});
+document.documentElement.lang=D.lang;
+render();
+function loadNews(){fetch("news.json?t="+Date.now()).then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&((j.fi&&j.fi.length)||(j.en&&j.en.length))){R=j;render(true)}}).catch(function(){})}
+loadNews();setInterval(loadNews,600000);
+</script></body></html>

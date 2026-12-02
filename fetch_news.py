@@ -1,0 +1,79 @@
+#!/usr/bin/env python3
+"""Hakee uutisotsikot RSS-syötteistä ja kirjoittaa news.json-tiedoston.
+Käyttää vain Pythonin vakiokirjastoa. Muokkaa FEEDS-listaa omiin lähteisiisi.
+Tarkista jokaisen lähteen käyttöehdot ennen julkaisua."""
+import json, re, html, hashlib, sys, urllib.request
+import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
+from zoneinfo import ZoneInfo
+
+# (kategoria, nimi, osoite). Kategoriat: top, popular, sport tai omasi.
+FEEDS = {
+  "fi": [
+    ("top",     "Yle Uutiset", "https://feeds.yle.fi/uutiset/v1/majorHeadlines/YLE_UUTISET.rss"),
+    ("popular", "Yle Uutiset", "https://feeds.yle.fi/uutiset/v1/mostRead/YLE_UUTISET.rss"),
+    ("sport",   "Yle Urheilu", "https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_URHEILU"),
+  ],
+  "en": [
+    ("top",     "Yle News", "https://feeds.yle.fi/uutiset/v1/majorHeadlines/YLE_NEWS.rss"),
+    ("popular", "Yle News", "https://feeds.yle.fi/uutiset/v1/mostRead/YLE_NEWS.rss"),
+  ],
+}
+PER_FEED, MAX_TOTAL, SUMMARY_LEN = 8, 24, 190
+
+def clean(t):
+    t = html.unescape(re.sub(r"<[^>]+>", " ", t or ""))
+    return re.sub(r"\s+", " ", t).strip()
+
+def shorten(t, n):
+    if len(t) <= n: return t
+    return t[:n].rsplit(" ", 1)[0].rstrip(",.;:") + "…"
+
+def when(s):
+    try:
+        d = parsedate_to_datetime(s).astimezone(ZoneInfo("Europe/Helsinki"))
+        return f"{d.day}.{d.month}. {d:%H:%M}"
+    except Exception:
+        return ""
+
+def image(item):
+    for el in item:
+        tag = el.tag.split("}")[-1]
+        if tag in ("enclosure", "thumbnail", "content") and el.get("url", "").startswith("https://"):
+            if tag != "enclosure" or "image" in el.get("type", "image"):
+                return el.get("url")
+    return ""
+
+def read(cat, src, url):
+    req = urllib.request.Request(url, headers={"User-Agent": "paiva-news-app/1.0"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        root = ET.fromstring(r.read())
+    out = []
+    for it in root.iter("item"):
+        g = lambda k: (it.findtext(k) or "")
+        link = g("link").strip()
+        title = clean(g("title"))
+        if not link or not title: continue
+        out.append({"id": int(hashlib.md5(link.encode()).hexdigest()[:8], 16), "c": cat,
+                    "src": src, "u": link, "m": when(g("pubDate")), "t": title,
+                    "s": shorten(clean(g("description")), SUMMARY_LEN), "img": image(it)})
+        if len(out) >= PER_FEED: break
+    return out
+
+result, total = {}, 0
+for lang, feeds in FEEDS.items():
+    seen, items = set(), []
+    for cat, src, url in feeds:
+        try:
+            for x in read(cat, src, url):
+                if x["u"] not in seen:
+                    seen.add(x["u"]); items.append(x)
+        except Exception as e:
+            print("Virhe:", url, e, file=sys.stderr)
+    result[lang] = items[:MAX_TOTAL]; total += len(result[lang])
+
+if total == 0:
+    print("Ei uutisia, news.json jätetään ennalleen.", file=sys.stderr); sys.exit(0)
+with open("news.json", "w", encoding="utf-8") as f:
+    json.dump(result, f, ensure_ascii=False, indent=1)
+print("Valmis:", {k: len(v) for k, v in result.items()})
