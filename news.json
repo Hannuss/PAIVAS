@@ -76,7 +76,7 @@
    "src": "Ilta-Sanomat",
    "u": "https://www.is.fi/tampereen-seutu/art-2000012452615.html",
    "m": "2.12. 22:44",
-   "t": "Ikävä ilmiö Tampereella: Kierrätysmyymälän ilmaiset vaatteet päätyivät kirpputorille myyntiin",
+   "t": "Kierrätysmyymälä tarjoaa ilmaisia vaatteita vähävaraisille – nyt syntyi ikävä lieveilmiö",
    "s": "Ilmaishuone tarjoaa tekstiilejä vähävaraisille ilmaiseksi.",
    "img": "https://images.sanoma-sndp.fi/7dcdaecdbfe13bd57f3e64e76eb8608e/normal/1440.jpg"
   },
@@ -343,14 +343,14 @@
    "img": "https://i.guim.co.uk/img/media/7f06549c266d5b302d168b57dc64604d8dae427a/295_14_2361_1888/master/2361.jpg?width=140&quality=85&auto=format&fit=max&s=102aec952785424068c68a70ba4dfd01"
   },
   {
-   "id": 2150040505,
+   "id": 4226557428,
    "c": "world",
    "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/2/suspected-arson-attacks-gut-two-mosques-in-texas?traffic_source=rss",
-   "m": "2.12. 22:25",
-   "t": "Suspected arson attacks gut two mosques in Texas",
-   "s": "An official from one of the mosques estimated more than $1m in damage had been done.",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796168029.jpg?resize=1440%2C1080&quality=80"
+   "u": "https://www.aljazeera.com/news/2026/12/2/us-congress-passes-a-new-epstein-files-bill-what-would-it-do?traffic_source=rss",
+   "m": "2.12. 23:01",
+   "t": "US Congress passes a new Epstein files bill. What would it do?",
+   "s": "Lawmakers are pushing for more information from the Department of Justice to ensure accountability and justice.",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b0f77e769539-1796175847.jpg?resize=1920%2C1440"
   },
   {
    "id": 245074441,
@@ -367,9 +367,9 @@
    "c": "world",
    "src": "BBC News",
    "u": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-   "m": "2.12. 21:01",
-   "t": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
-   "s": "Six others have been killed in a Russian air strike on the main bus terminal in Ukraine's second largest city, Kharkiv, local officials say.",
+   "m": "2.12. 23:09",
+   "t": "German embassy in Kyiv damaged as 24 killed in Russian attacks across Ukraine, officials say",
+   "s": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
    "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg"
   },
   {
@@ -383,14 +383,14 @@
    "img": "https://i.guim.co.uk/img/media/2e98eb287bff2d9e2bb0d1138c2d594217548495/230_1012_4439_3549/master/4439.jpg?width=140&quality=85&auto=format&fit=max&s=fb9f6e8a0af5b4dcfb1a5e44cf780ddf"
   },
   {
-   "id": 422240511,
+   "id": 2622090654,
    "c": "world",
    "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/2/trump-administration-clears-syria-to-receive-military-assistance?traffic_source=rss",
-   "m": "2.12. 22:22",
-   "t": "Trump administration clears Syria to receive military assistance",
-   "s": "The move is the latest sign of improving US-Syria ties, nearly two years after the fall of Bashar al-Assad.",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b10762417-1796240932.jpg?resize=1920%2C1440"
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/2/aje-onl-nf_guterres-highlights-ongoing-obstacles-to-gaza-peace-021226?traffic_source=rss",
+   "m": "2.12. 22:56",
+   "t": "Guterres highlights ongoing obstacles to Gaza peace as term nears end",
+   "s": "UN Secretary-General Antonio Guterres says that progress in Gaza remains difficult amid Israeli resistance.",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796244964.jpg?resize=1920%2C1080&quality=80"
   },
   {
    "id": 1980911619,
@@ -423,14 +423,14 @@
    "img": "https://i.guim.co.uk/img/media/15b758e981809618e91cf62f9e1d189ac6dc395f/593_0_1455_1163/master/1455.jpg?width=140&quality=85&auto=format&fit=max&s=9035ddb25ab6eaa2afc594a24c7271cc"
   },
   {
-   "id": 1609598206,
+   "id": 1183649919,
    "c": "world",
    "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/2/kyiv-mayor-warns-russia-is-turning-its-attacks-on-ukraines-cities?traffic_source=rss",
-   "m": "2.12. 22:21",
-   "t": "Kyiv mayor warns Russia is turning its attacks on Ukraine’s cities",
-   "s": "Kyiv Mayor Vitali Klitschko says Russia is trying to destroy Ukraine from within.",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-20.16.34-1796242680.png?resize=1200%2C675"
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/2/jensen-huang-jokes-on-stage-as-he-surprises-nvidia-conference?traffic_source=rss",
+   "m": "2.12. 22:50",
+   "t": "Jensen Huang jokes on stage as he surprises Nvidia conference",
+   "s": "Nvidia CEO Jensen Huang made an unannounced appearance at the company’s developers conference in Washington DC.",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796244611.jpg?resize=1920%2C1080&quality=80"
   },
   {
    "id": 4220274157,
@@ -463,14 +463,14 @@
    "img": "https://i.guim.co.uk/img/media/420a704a7b9337bcc84564de8c0db0836d052aac/433_0_5275_4223/master/5275.jpg?width=140&quality=85&auto=format&fit=max&s=558556ddc90089bd8666c299074f9675"
   },
   {
-   "id": 1313940584,
+   "id": 1959555437,
    "c": "world",
    "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/economy/2026/12/2/nvidia-ceo-back-on-us-capitol-hill-as-companys-top-lawyer-is-questioned?traffic_source=rss",
-   "m": "2.12. 22:15",
-   "t": "Nvidia CEO back on US Capitol Hill as company’s top lawyer is questioned",
-   "s": "Nvidia's general counsel is being interviewed by US House committees overseeing foreign affairs and US-China issues.",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b0fc4783f5b-1796195448.jpg?resize=1920%2C1440"
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/2/rubio-russia-ukraine-war-could-spread-across-the-globe?traffic_source=rss",
+   "m": "2.12. 22:37",
+   "t": "Rubio: Russia-Ukraine war could spread across the globe",
+   "s": "US Secretary of State Marco Rubio warned that Russia’s war in Ukraine risks “metastasising” into NATO territory.",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b108168-1796243816.jpg?resize=1920%2C1440"
   },
   {
    "id": 2558364541,
@@ -503,14 +503,14 @@
    "img": "https://i.guim.co.uk/img/media/5dab08ae82f0cdc38be48420021d99592e503797/0_0_3822_3059/master/3822.jpg?width=140&quality=85&auto=format&fit=max&s=a19115f842ffc6bbcb990cff25c5d26d"
   },
   {
-   "id": 2601491372,
+   "id": 2150040505,
    "c": "world",
    "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/2/the-coffee-culture-bringing-people-together-in-eastern-sudan?traffic_source=rss",
-   "m": "2.12. 22:01",
-   "t": "The coffee culture bringing people together in eastern Sudan",
-   "s": "In eastern Sudan, ‘jabana’ coffee is a tradition that brings people together, including those displaced by war.",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-Sudan-coffee-1796241804.jpg?resize=1920%2C1080&quality=80"
+   "u": "https://www.aljazeera.com/news/2026/12/2/suspected-arson-attacks-gut-two-mosques-in-texas?traffic_source=rss",
+   "m": "2.12. 22:25",
+   "t": "Suspected arson attacks gut two mosques in Texas",
+   "s": "An official from one of the mosques estimated more than $1m in damage had been done.",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796168029.jpg?resize=1440%2C1080&quality=80"
   },
   {
    "id": 3221904399,
@@ -543,14 +543,14 @@
    "img": "https://i.guim.co.uk/img/media/0dc03ed913a8f83fee191f80458253942cbe1414/0_0_3500_2800/master/3500.jpg?width=140&quality=85&auto=format&fit=max&s=b98d65385b55591f3557e999db0f9fda"
   },
   {
-   "id": 3539389140,
+   "id": 422240511,
    "c": "world",
    "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/2/unesco-recognises-jerusalem-bread-as-palestinian-cultural-heritage?traffic_source=rss",
-   "m": "2.12. 21:35",
-   "t": "UNESCO recognises Jerusalem bread as Palestinian cultural heritage",
-   "s": "UNESCO has recognised Jerusalem's traditional sesame bread as part of Palestinian intangible cultural heritage",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796240151.jpg?resize=1920%2C1080&quality=80"
+   "u": "https://www.aljazeera.com/news/2026/12/2/trump-administration-clears-syria-to-receive-military-assistance?traffic_source=rss",
+   "m": "2.12. 22:22",
+   "t": "Trump administration clears Syria to receive military assistance",
+   "s": "The move is the latest sign of improving US-Syria ties, nearly two years after the fall of Bashar al-Assad.",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b10762417-1796240932.jpg?resize=1920%2C1440"
   },
   {
    "id": 3891691585,
