@@ -7,19 +7,27 @@ import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
 from zoneinfo import ZoneInfo
 
-# (kategoria, nimi, osoite). Kategoriat: top, popular, sport tai omasi.
+# (kategoria, nimi, osoite). Kategoriat: top, popular, sport, economy, world tai omasi.
 FEEDS = {
   "fi": [
-    ("top",     "Yle Uutiset", "https://feeds.yle.fi/uutiset/v1/majorHeadlines/YLE_UUTISET.rss"),
-    ("popular", "Yle Uutiset", "https://feeds.yle.fi/uutiset/v1/mostRead/YLE_UUTISET.rss"),
-    ("sport",   "Yle Urheilu", "https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_URHEILU"),
+    ("top",     "Yle Uutiset",   "https://feeds.yle.fi/uutiset/v1/majorHeadlines/YLE_UUTISET.rss"),
+    ("top",     "Ilta-Sanomat",  "https://www.is.fi/rss/tuoreimmat.xml"),
+    ("top",     "Iltalehti",     "https://www.iltalehti.fi/rss/uutiset.xml"),
+    ("popular", "Yle Uutiset",   "https://feeds.yle.fi/uutiset/v1/mostRead/YLE_UUTISET.rss"),
+    ("sport",   "Yle Urheilu",   "https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_URHEILU"),
+    ("economy", "Ilta-Sanomat",  "https://www.is.fi/rss/taloussanomat.xml"),
   ],
   "en": [
-    ("top",     "Yle News", "https://feeds.yle.fi/uutiset/v1/majorHeadlines/YLE_NEWS.rss"),
-    ("popular", "Yle News", "https://feeds.yle.fi/uutiset/v1/mostRead/YLE_NEWS.rss"),
+    ("top",     "Yle News",      "https://feeds.yle.fi/uutiset/v1/majorHeadlines/YLE_NEWS.rss"),
+    ("world",   "BBC News",      "https://feeds.bbci.co.uk/news/world/rss.xml"),
+    ("world",   "The Guardian",  "https://www.theguardian.com/world/rss"),
+    ("world",   "DW",            "https://rss.dw.com/rdf/rss-en-all"),
+    ("world",   "Al Jazeera",    "https://www.aljazeera.com/xml/rss/all.xml"),
+    ("world",   "NPR",           "https://feeds.npr.org/1001/rss.xml"),
+    ("popular", "Yle News",      "https://feeds.yle.fi/uutiset/v1/mostRead/YLE_NEWS.rss"),
   ],
 }
-PER_FEED, MAX_TOTAL, SUMMARY_LEN = 8, 24, 190
+PER_FEED, MAX_TOTAL, SUMMARY_LEN = 6, 48, 190
 
 def clean(t):
     t = html.unescape(re.sub(r"<[^>]+>", " ", t or ""))
@@ -39,9 +47,10 @@ def when(s):
 def image(item):
     for el in item:
         tag = el.tag.split("}")[-1]
-        if tag in ("enclosure", "thumbnail", "content") and el.get("url", "").startswith("https://"):
-            if tag != "enclosure" or "image" in el.get("type", "image"):
-                return el.get("url")
+        u = el.get("url", "")
+        if tag in ("enclosure", "thumbnail", "content") and u.startswith("https://"):
+            if "image" in el.get("type", "image") and not re.search(r"\.(mp3|mp4|m4a|mov|webm)(\?|$)", u):
+                return u
     return ""
 
 def read(cat, src, url):
@@ -62,14 +71,17 @@ def read(cat, src, url):
 
 result, total = {}, 0
 for lang, feeds in FEEDS.items():
-    seen, items = set(), []
+    lists = []
     for cat, src, url in feeds:
         try:
-            for x in read(cat, src, url):
-                if x["u"] not in seen:
-                    seen.add(x["u"]); items.append(x)
+            lists.append(read(cat, src, url))
         except Exception as e:
             print("Virhe:", url, e, file=sys.stderr)
+    seen, items = set(), []
+    for i in range(PER_FEED):          # vuorotellen kustakin lähteestä, jotta lähteet sekoittuvat
+        for lst in lists:
+            if i < len(lst) and lst[i]["u"] not in seen:
+                seen.add(lst[i]["u"]); items.append(lst[i])
     result[lang] = items[:MAX_TOTAL]; total += len(result[lang])
 
 if total == 0:
