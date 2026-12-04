@@ -1,334 +1,354 @@
 {
  "fi": [
   {
-   "id": 2657830145,
+   "id": 42042625,
    "c": "top",
    "src": "Yle Uutiset",
-   "u": "https://yle.fi/a/74-20260597?origin=rss",
-   "m": "4.12. 11:32",
-   "t": "Silminnäkijä Ylelle: Näin Karfin perheen Norjassa jo kesällä 2025",
-   "s": "Ylen tietojen mukaan poliisi sai silminnäkijävihjeen Karfin perheestä Oslon läheltä kesällä 2025.",
-   "img": "https://img.img-cdn.yle.fi/crop_extract,w_2048,h_1152,x_0,y_272/crop_fill,w_1200,h_628/f_auto/39-17477236b12838926b37/1796375487"
+   "u": "https://yle.fi/a/74-20260721?origin=rss",
+   "m": "4.12. 17:00",
+   "t": "Yli kaksi vuotta pakoillut Karoliina Karf puhuu ensi kertaa medialle Ylen haastattelussa",
+   "s": "Torstaina Norjassa kiinniotettu Karoliina Karf puhuu tapauksestaan ensi kertaa medialle.",
+   "img": "https://img.img-cdn.yle.fi/crop_extract,w_3839,h_2160,x_0,y_0/crop_fill,w_1200,h_628/f_auto/39-17479626b12c22c147f2/1796391533"
   },
   {
-   "id": 2057882381,
+   "id": 2256064578,
    "c": "top",
    "src": "Ilta-Sanomat",
-   "u": "https://www.is.fi/ulkomaat/art-2000012457132.html",
-   "m": "4.12. 12:25",
-   "t": "Abby Choin, 28, raaka murha järkytti maailmaa – nyt tuli tuomio",
-   "s": "Tunnettu malli murhattiin raa’asti.",
-   "img": "https://images.sanoma-sndp.fi/5f95dd38d2ddeed0a768433976aa3121/normal/1440.jpg"
+   "u": "https://www.is.fi/kotimaa/art-2000012451626.html",
+   "m": "4.12. 21:30",
+   "t": "”Laura” kertoo Sami Kieksille huijaus­puheluista, joilla sadoilta suomalaisilta vietiin säästöt",
+   "s": "Huijauspuheluita tekevä ”Laura” paljastaa, mitä tapahtui, kun hän huijasi uhreilta rahaa puhelimitse.",
+   "img": "https://images.sanoma-sndp.fi/82b3fcc9d8b03eb004a794461e9a2d9a/normal/1440.jpg"
   },
   {
-   "id": 3961053376,
+   "id": 236717791,
    "c": "top",
    "src": "Iltalehti",
-   "u": "https://www.iltalehti.fi/politiikka/a/cd46f039-43e6-4dad-9b19-b7efc432cd0e?utm_source=rss",
-   "m": "4.12. 08:10",
-   "t": "Raju veromoukari ja 5 miljardin säästöt julki – Näin SDP sopeuttaisi",
-   "s": "SDP julkisti odotetun talousohjelmansa. Puolue esittää viiden miljardin euron menotoimia eli säästöjä ja sopeutusta sekä muun muassa kovatuloisten verotusta kiristävää 3,9 miljardin euron…",
-   "img": "https://img.ilcdn.fi/VjY1mYISl5HfOke0Bx8fQe3OT9M=/1024x640/top/img-s3.ilcdn.fi/32553a72b432b0e70a59318be76967c7a610654f9573d8a2cad4aec5ede5cd02.jpg"
+   "u": "https://www.iltalehti.fi/kotimaa/a/a440cdc5-7ba7-4d6a-8e9e-3ac6fecc399f?utm_source=rss",
+   "m": "4.12. 21:34",
+   "t": "Väite itsenäisyys­päivän tapahtumasta leviää verkossa – Poliisi: ”Ihan pelkkä nettitrolli”",
+   "s": "Sekä poliisi että muslimiyhteisö tyrmäävät väitteen itsenäisyyspäivänä Senaatintorilla järjestettävästä rukoustilaisuudesta. Sosiaalisessa mediassa leviää ilmoitus, jossa mainostetaan…",
+   "img": "https://img.ilcdn.fi/kdQANT_pwTaN2hR9mTTYTC8Aym4=/1024x640/top/img-s3.ilcdn.fi/f63f69ec49bb79e6e50e740623b2c1bb2cd422d095bb4fc54192bebfb2646e5b.jpg"
   },
   {
-   "id": 1530885603,
+   "id": 2058841762,
+   "c": "sport",
+   "src": "Yle Urheilu",
+   "u": "https://yle.fi/a/74-20260743?origin=rss",
+   "m": "4.12. 21:13",
+   "t": "Jukurit-hyökkääjä sortui viime hetkillä törkytemppuun ja lensi ulos",
+   "s": "Vaasan Sport otti tärkeän voiton KalPasta liigan häntäpään kamppailussa.",
+   "img": "https://img.img-cdn.yle.fi/crop_extract,w_5435,h_3057,x_0,y_0/crop_fill,w_1200,h_628/f_auto/39-154372368fcf13f52dd4/1761407381"
+  },
+  {
+   "id": 484275226,
+   "c": "economy",
+   "src": "Ilta-Sanomat",
+   "u": "https://www.is.fi/taloussanomat/art-2000012457398.html",
+   "m": "4.12. 20:05",
+   "t": "Yli satavuotias hulppea kivitalo kiinnostaa uteliaita – näin paljon siitä on tarjottu",
+   "s": "Vihdissä myydään huutokaupalla vanhaa hoivakotia, jossa on yli tuhat neliötä.",
+   "img": "https://images.sanoma-sndp.fi/17691f239baba78b77d43e67e734b8c5/normal/1440.jpg"
+  },
+  {
+   "id": 1322249936,
+   "c": "top",
+   "src": "Yle Uutiset",
+   "u": "https://yle.fi/a/74-20260729?origin=rss",
+   "m": "4.12. 18:53",
+   "t": "Yle Norjassa: Tällaisella alueella Karfin perhe on viettänyt viime ajat",
+   "s": "Ylen Pohjoismaiden kirjeenvaihtaja Jenny Matikainen kävi talolla, jossa Karfin perhe asui ennen poliisin kiinniottoa.",
+   "img": "https://img.img-cdn.yle.fi/crop_extract,w_1919,h_1080,x_0,y_0/crop_fill,w_1200,h_628/f_auto/39-17480526b12f4bb8ad25/1796404454"
+  },
+  {
+   "id": 812136158,
+   "c": "top",
+   "src": "Ilta-Sanomat",
+   "u": "https://www.is.fi/ulkomaat/art-2000012458844.html",
+   "m": "4.12. 21:25",
+   "t": "Trumpin ex-luottomies tuomittiin vankeuteen",
+   "s": "John Bolton sai kuuden kuukauden tuomion.",
+   "img": "https://images.sanoma-sndp.fi/afc48a5df1c02a4796b8f38fe1a316d9/normal/1440.jpg"
+  },
+  {
+   "id": 3599654326,
+   "c": "top",
+   "src": "Iltalehti",
+   "u": "https://www.iltalehti.fi/ulkomaat/a/3fe19f10-1331-434e-8b29-170e731d3515?utm_source=rss",
+   "m": "4.12. 21:11",
+   "t": "Trumpin vävyn ehdotus tyrmistyttää Euroopassa – Taustalla vakava pelko",
+   "s": "Eurooppalaiset liittolaiset ovat huolissaan Yhdysvaltojen ehdottamiin turvatakuihin liittyvistä epäselvyyksistä. Eurooppalaiset liittolaiset suhtautuvat epäluuloisesti Jared Kushnerin…",
+   "img": "https://img.ilcdn.fi/6YJIKQSjGFVE3sD0c6Sr4y1jF70=/1024x640/top/img-s3.ilcdn.fi/40266c8080e4bef5ac42126ddf20c497d8af36dc85dd04caf2b9ecca795a92ec.jpg"
+  },
+  {
+   "id": 3754733105,
    "c": "popular",
    "src": "Yle Uutiset",
-   "u": "https://yle.fi/a/74-20260411?origin=rss",
-   "m": "4.12. 05:30",
-   "t": "Tutki, miten paljon sinun kotikulmillasi tienataan",
-   "s": "Ostovoima on kasvanut eniten eläkeläisvaltaisilla alueilla. Muu Suomi otti pääkaupunkiseutua kiinni mediaanituloissa.",
-   "img": "https://img.img-cdn.yle.fi/crop_extract,w_3839,h_2160,x_0,y_0/crop_fill,w_1200,h_628/f_auto/39-17476066b1194f28a643/1796314506"
+   "u": "https://yle.fi/a/74-20260399?origin=rss",
+   "m": "4.12. 11:40",
+   "t": "Asiantuntijoilta hurja ehdotus: työttömille 100 prosentin veroaste",
+   "s": "Työterveyslaitoksen asiantuntijat ehdottavat ratkaisuja osatyökykyisten työttömien kannustinloukkujen purkamiseksi.",
+   "img": "https://img.img-cdn.yle.fi/crop_extract,w_5912,h_3325,x_0,y_321/crop_fill,w_1200,h_628/f_auto/39-16476086a1024b425c07/1779442932"
   },
   {
-   "id": 423299485,
+   "id": 1974110555,
    "c": "sport",
    "src": "Yle Urheilu",
-   "u": "https://yle.fi/a/74-20260606?origin=rss",
-   "m": "4.12. 12:03",
-   "t": "Dopingtuomiosta vapautunut saksalaishiihtäjä häikäisi heti – sai Kimmo Porttilan karjumaan",
-   "s": "Victoria Carl teki mielettömän nousun kisassa. Vilma Nissinen oli yhdeksäs.",
-   "img": "https://img.img-cdn.yle.fi/crop_extract,w_4278,h_2406,x_0,y_146/crop_fill,w_1200,h_628/f_auto/39-17477496b128e3f679f0/1796378205"
+   "u": "https://yle.fi/a/74-20260734?origin=rss",
+   "m": "4.12. 20:19",
+   "t": "Huuhkajien valmentaja Jacob Friis avautui ensi kertaa potkuistaan – ”Tiesin jo, että vastuu kaadettiin minun niskaani”",
+   "s": "Jacob Friis puhui ensimmäistä kertaa erottamisestaan Suomen päävalmentajan pestistä Tipsbladetin Transferguru-podcastissa.",
+   "img": "https://img.img-cdn.yle.fi/crop_extract,w_5120,h_2880,x_0,y_0/crop_fill,w_1200,h_628/f_auto/39-17384716af8965af1d21/1794676408"
   },
   {
-   "id": 1239156638,
+   "id": 2716060632,
    "c": "economy",
    "src": "Ilta-Sanomat",
-   "u": "https://www.is.fi/taloussanomat/art-2000012448928.html",
-   "m": "4.12. 11:00",
-   "t": "Kaikki tutut hillot eivät enää ole hilloja – tästä on kyse",
-   "s": "EU-sääntö näkyy kaupan hyllyllä.",
-   "img": "https://images.sanoma-sndp.fi/9a8246c0ba32b1e972c4d0755743e532/normal/1440.jpg"
+   "u": "https://www.is.fi/taloussanomat/art-2000012458773.html",
+   "m": "4.12. 19:34",
+   "t": "Juha Kivelä jättää tehtävänsä välittömästi",
+   "s": "Kivelä jättää tehtävänsä 4. joulukuuta.",
+   "img": "https://images.sanoma-sndp.fi/120240eb1149835e2ce59c8ae37dda8b/normal/1440.jpg"
   },
   {
-   "id": 3983092865,
+   "id": 4095359337,
    "c": "top",
    "src": "Yle Uutiset",
-   "u": "https://yle.fi/a/74-20260516?origin=rss",
-   "m": "3.12. 17:59",
-   "t": "Karfin perhe löytyi Norjasta – VG: Löytöpaikka on Akershusin lääni",
-   "s": "Karfin perhe oli kateissa toukokuusta 2024 lähtien. Vanhempien norjalaisten oikeusavustajien mukaan he vastustavat luovuttamista Suomeen.",
-   "img": "https://img.img-cdn.yle.fi/crop_extract,w_1773,h_997,x_0,y_75/crop_fill,w_1200,h_628/f_auto/39-1475866684048da7ba9f/1752826455"
+   "u": "https://yle.fi/a/74-20260578?origin=rss",
+   "m": "4.12. 19:43",
+   "t": "Tämä nainen nousee kerta toisensa jälkeen miesten valtaporukoiden johtoon – kolme sitaattia kertoo miksi",
+   "s": "Christine Lagarde alkaa nyt johtaa Maailman talousfoorumia. Hän on rikkonut maailmassa ehkä eniten lasikattoja.",
+   "img": "https://img.img-cdn.yle.fi/crop_extract,w_3669,h_2063,x_0,y_137/crop_fill,w_1200,h_628/f_auto/39-17477426b128cab45d51/1796377843"
   },
   {
-   "id": 4086674347,
+   "id": 3932590137,
    "c": "top",
    "src": "Ilta-Sanomat",
-   "u": "https://www.is.fi/ulkomaat/art-2000012456342.html",
-   "m": "4.12. 12:23",
-   "t": "Senaattori tylytti Nvidian pomoa: ”En usko sanaakaan”",
-   "s": "Yhdysvaltain presidentti Donald Trump osoitti jälleen tukensa Nvidian Jensen Huangille.",
-   "img": "https://images.sanoma-sndp.fi/d2bb7b121fa22df3963c5df0a3a0594b/normal/1440.jpg"
+   "u": "https://www.is.fi/valioliiga/art-2000012441956.html",
+   "m": "4.12. 21:19",
+   "t": "Kommentti: Liverpool löysi todellisen helmen",
+   "s": "Jeremy Jacquet on päässyt Anfieldilla ihanteelliseen paikkaan kahden kokeneen huippupuolustajan väliin, kirjoittaa Jaakko Tiira.",
+   "img": "https://images.sanoma-sndp.fi/ca808c44deb0777f54ed7b1400f072ad/normal/1440.jpg"
   },
   {
-   "id": 3639170482,
+   "id": 2103711322,
    "c": "top",
    "src": "Iltalehti",
-   "u": "https://www.iltalehti.fi/kotimaa/a/41dcf19d-fe4c-45ac-af2d-10c660679157?utm_source=rss",
-   "m": "4.12. 12:00",
-   "t": "Patsas leikattiin poikki Helsingissä",
-   "s": "Patsas esitti Katariina Saksilaista istumassa rantakalliolla. Nyt jäljellä on enää jalat. Helsingin Verkatehtaanpuistossa sijaitsevasta Katariina Saksilaista esittävästä pronssipatsaasta on…",
-   "img": "https://img.ilcdn.fi/cXpwrGtWu5bAxrk4JlEksVeasVY=/1024x640/top/img-s3.ilcdn.fi/ffc10a79d63062fcf0b499863773d2f3268d1f749db0e4bdc4e33bd5e48dad0e.jpg"
+   "u": "https://www.iltalehti.fi/kotimaa/a/0ab5ed08-dad5-41f6-a65a-d821ad9a3d96?utm_source=rss",
+   "m": "4.12. 20:55",
+   "t": "HS: 25-vuotias Nelli syntyi Tampereella ja eli koko ikänsä Suomessa – Nyt uhkaa karkotus",
+   "s": "Koko elämänsä Suomessa asunut nuori nainen aiotaan karkottaa Ruotsiin jatkuvien rikosten takia, kertoo Helsingin Sanomat. Koko ikänsä Suomessa asunut Nelli halutaan karkottaa Ruotsiin…",
+   "img": "https://img.ilcdn.fi/MZfjy3rUYHmEyQdYhEXMgIlihOI=/1024x640/top/img-s3.ilcdn.fi/ae9a460cb18bd6e105c8d1eb9027ca5a52e40084ff9f11a307cf09f489abb47d.jpg"
   },
   {
-   "id": 2827914042,
+   "id": 1565095954,
    "c": "popular",
    "src": "Yle Uutiset",
-   "u": "https://yle.fi/a/74-20260536?origin=rss",
-   "m": "4.12. 06:35",
-   "t": "Analyysi: Jos Jensen Huang valehteli senaattoreille, sekava seksielämä on hänen pienin ongelmansa",
-   "s": "Senaatin kuuleminen oli vasta alkusoitto Nvidian skandaalin selvittämisessä, kirjoittaa Yhdysvaltain-kirjeenvaihtaja Rosa Kettumäki.",
-   "img": "https://img.img-cdn.yle.fi/crop_extract,w_5000,h_2812,x_0,y_0/crop_fill,w_1200,h_628/f_auto/39-17476566b1264ca0ea34/1796367605"
+   "u": "https://yle.fi/a/74-20260630?origin=rss",
+   "m": "4.12. 14:00",
+   "t": "Poliisi kertoo, miten Karfit otettiin kiinni Norjassa: perhe yllättyi, muttei tehnyt vastarintaa",
+   "s": "Rikoskomisario Juha Järvelin avaa jutussa kiinnioton yksityiskohtia. Vanhempien vangitsemiskäsittelyt Norjassa siirrettiin tulkkausongelmien takia.",
+   "img": "https://img.img-cdn.yle.fi/crop_extract,w_3839,h_2160,x_0,y_0/crop_fill,w_1200,h_628/f_auto/39-17479626b12c22c147f2/1796391533"
   },
   {
-   "id": 2033617700,
+   "id": 2454829495,
    "c": "sport",
    "src": "Yle Urheilu",
-   "u": "https://yle.fi/a/74-20260621?origin=rss",
-   "m": "4.12. 11:59",
-   "t": "Kivut veivät voiton – Lassi Lappalainen lopettaa pelaajauransa",
-   "s": "",
-   "img": "https://img.img-cdn.yle.fi/crop_extract,w_3000,h_1687,x_0,y_159/crop_fill,w_1200,h_628/f_auto/39-99404962f8b9bd3d15e/1660467668"
+   "u": "https://yle.fi/a/74-20260718?origin=rss",
+   "m": "4.12. 18:14",
+   "t": "Norjan urheilutähdeltä harvinainen urheiluteko – voittanut niin maastohiihdossa kuin ampumahiihdossa",
+   "s": "Norjan Einar Hedegartista tuli ensimmäinen urheilija 20 vuoteen, joka on pystynyt voittamaan maailmancupin osakilpailun niin maastohiihdossa kuin ampumahiihdossa.",
+   "img": "https://img.img-cdn.yle.fi/crop_extract,w_4000,h_2250,x_0,y_184/crop_fill,w_1200,h_628/f_auto/39-17480436b12e0b82d04f/1796399315"
   },
   {
-   "id": 720840617,
+   "id": 1503016740,
    "c": "economy",
    "src": "Ilta-Sanomat",
-   "u": "https://www.is.fi/taloussanomat/art-2000012456451.html",
-   "m": "4.12. 09:07",
-   "t": "Laki muuttui nyt: raaputus­arpoja voi taas antaa lahjaksi",
-   "s": "Raaputusarvan voiton lunastaminen voi osoittautua yllättävän mutkikkaaksi.",
-   "img": "https://images.sanoma-sndp.fi/3bec5244415b3c564f025abd6f46f4da/normal/1440.jpg"
+   "u": "https://www.is.fi/taloussanomat/art-2000012458642.html",
+   "m": "4.12. 18:15",
+   "t": "”Asbestitontut” vedetään myynnistä",
+   "s": "Koristetontun sisällä on muovipussi, jonka hiekka saattaa sisältää pienen määrän valkoista asbestia.",
+   "img": "https://images.sanoma-sndp.fi/47d2d26fadeaba9ebd15f08ec00f08d4/normal/1440.jpg"
   },
   {
-   "id": 1369977420,
+   "id": 385323624,
    "c": "top",
    "src": "Yle Uutiset",
-   "u": "https://yle.fi/a/74-20260626?origin=rss",
-   "m": "4.12. 12:11",
-   "t": "Traficom: Tekoälyagenttien avulla tehty tietomurtoja myös Suomessa",
-   "s": "",
-   "img": "https://img.img-cdn.yle.fi/crop_fill,w_1200,h_628/f_auto/39-12692236617e49e05397"
+   "u": "https://yle.fi/a/74-20257938?origin=rss",
+   "m": "4.12. 18:00",
+   "t": "Hiljaisuus, joka tuntui ikuisuudelta – Katri Ylander paljastaa kauhunhetkensä keikalta",
+   "s": "Laulaja Katri Ylander kertoo ”kirouksestaan”, joka ei jättänyt häntä rauhaan. Vasta nyt keikkailu tietyn hitin kanssa on alkanut taas sujua.",
+   "img": "https://img.img-cdn.yle.fi/crop_extract,w_5480,h_3082,x_0,y_62/crop_fill,w_1200,h_628/f_auto/39-17410476aff143d0295d/1795101999"
   },
   {
-   "id": 2961588645,
+   "id": 906567305,
    "c": "top",
    "src": "Ilta-Sanomat",
-   "u": "https://www.is.fi/tv-ja-elokuvat/art-2000012457258.html",
-   "m": "4.12. 12:20",
-   "t": "TIS-Ville ja Jonna-rakas: kihlat!",
-   "s": "TIS-pariskunta karautti kihloihin.",
-   "img": "https://images.sanoma-sndp.fi/f2b9423d295e6d509eb686c399727757/normal/1440.jpg"
+   "u": "https://www.is.fi/viihde/art-2000012458876.html",
+   "m": "4.12. 21:07",
+   "t": "Kimmo Vehviläisellä todettiin syöpä – myös tytär sairastui",
+   "s": "Kimmo Vehviläinen ja Peppi-tytär sairastuivat molemmat.",
+   "img": "https://images.sanoma-sndp.fi/75a785feb9f7f30f25555243a20f4f46/normal/1440.jpg"
   },
   {
-   "id": 3940921853,
+   "id": 2804041098,
    "c": "top",
    "src": "Iltalehti",
-   "u": "https://www.iltalehti.fi/kotimaa/a/a8328df2-8cef-4e83-9818-211d22b32eaf?utm_source=rss",
-   "m": "4.12. 11:54",
-   "t": "Jos tunnet töytäisyn kaupassa, saatat olla pian rikoksen uhri – Poliisilta uutta tietoa kauheasta ilmiöstä",
-   "s": "Poliisi kertoo lisää tietoja Turussa nousseesta taskuvarasilmiöstä. Lounais-Suomen poliisi antaa lisätietoja Turun alueella havaituista taskuvarkaista. Rikoskomisario Teemu Casagrande…",
-   "img": "https://img.ilcdn.fi/yL4748ijmJlBcFADbMyFTNEtHfo=/1024x640/top/img-s3.ilcdn.fi/0c825a7239503a16ccd82d37360e919d8c118e43624f9d281d1d4d3ff4c8dffc.jpg"
+   "u": "https://www.iltalehti.fi/kotimaa/a/50678486-a4ea-4310-8390-91f5516e1614?utm_source=rss",
+   "m": "4.12. 20:43",
+   "t": "Tältä näyttää painajainen helsinki­läisessä luksustornissa – Jo sisään­käynnillä vastassa on karu näky",
+   "s": "Talon asukkaat ovat vaatineet vuokranantajalta toimia, sillä turvallisuudentunne on romahtanut hetkessä. Helsingin Vuosaaressa sijaitsevan ”luksustornitalon” ensimmäisessä kerroksessa…",
+   "img": "https://img.ilcdn.fi/AVmmw511X1sPmL2ZsqtiNxkXJOU=/1024x640/top/img-s3.ilcdn.fi/809462fe07964a224e9bfe3df5f3f283d9ab565a0edda2101d3279566d96ec72.jpg"
   },
   {
-   "id": 3305869462,
+   "id": 3432707424,
    "c": "popular",
    "src": "Yle Uutiset",
-   "u": "https://yle.fi/a/74-20260407?origin=rss",
-   "m": "3.12. 16:06",
-   "t": "Sääilmiön voimakkuus kauhistuttaa tutkijoita: ”Meillä ei ole enää sanoja”",
-   "s": "Maailman ilmatieteen järjestön WMO:n mukaan nyt käynnissä oleva El Niño -sääilmiö on voimakkain koskaan mitattu.",
-   "img": "https://img.img-cdn.yle.fi/crop_extract,w_1159,h_651,x_0,y_0/crop_fill,w_1200,h_628/f_auto/39-17475066b116bfa00207/1796303906"
+   "u": "https://yle.fi/a/74-20260649?origin=rss",
+   "m": "4.12. 14:58",
+   "t": "Madonna poseeraa kuin Hugo Simbergin haavoittunut enkeli",
+   "s": "Yhdysvaltalaisessa V Magazine -muotilehdessä Madonna on kuvattuna kuin haavoittunut enkeli Hugo Simbergin samannimisessä maalauksessa.",
+   "img": "https://img.img-cdn.yle.fi/crop_extract,w_1919,h_1080,x_0,y_0/crop_fill,w_1200,h_628/f_auto/39-17478536b12aac94eca5/1796385808"
   },
   {
-   "id": 1611131300,
+   "id": 4181008847,
    "c": "sport",
    "src": "Yle Urheilu",
-   "u": "https://yle.fi/a/74-20260567?origin=rss",
-   "m": "4.12. 10:42",
-   "t": "Olivier Nkamhoua pelasi ensimmäistä kertaa El Clasicossa: ”Ei mennyt meidän suuntaan”",
-   "s": "Olivier Nkamhoua pääsi toisena suomalaisena kehiin koripallon El Clasicossa.",
-   "img": "https://img.img-cdn.yle.fi/crop_extract,w_6206,h_3490,x_0,y_16/crop_fill,w_1200,h_628/f_auto/39-17444196b08793578453/1795717753"
+   "u": "https://yle.fi/a/74-20260723?origin=rss",
+   "m": "4.12. 18:10",
+   "t": "Puolan urheiluministeri: ”Venäjä käyttää urheilua politiikan välineenä” – vastaus on täyskielto",
+   "s": "Puolan hallitus tiukentaa linjaansa ja kieltää venäläisurheilijat kokonaan kotimaisista kilpailuista.",
+   "img": "https://img.img-cdn.yle.fi/crop_extract,w_1919,h_1080,x_0,y_0/crop_fill,w_1200,h_628/f_auto/39-17480326b12dbcdbbf09/1796398184"
   },
   {
-   "id": 994260776,
+   "id": 1711239775,
    "c": "economy",
    "src": "Ilta-Sanomat",
-   "u": "https://www.is.fi/taloussanomat/art-2000012456367.html",
-   "m": "4.12. 08:06",
-   "t": "Bitcoinin arvo syöksyy",
-   "s": "Bitcoinin kurssi on pudonnut alimmilleen kahteen vuoteen. Tekoälyn nopea kehitys on vaarantanut nykyiset verkossa käytettävät salausmenetelmät. Pelkona on, että hakkerit kykenevät…",
-   "img": "https://images.sanoma-sndp.fi/70edd14c6c97564fa5ab2550ca35e0b5/normal/1440.jpg"
+   "u": "https://www.is.fi/taloussanomat/art-2000012458203.html",
+   "m": "4.12. 16:30",
+   "t": "LUT-yliopisto irtisanoo 70 työntekijää",
+   "s": "Irtisanomiset eivät koskeneet LUT-yliopiston tutkijoita ja opettajia. Ammattiliitto pelkää, että opetuksen laatu voi silti heiketä.",
+   "img": "https://images.sanoma-sndp.fi/c35fcb2d099d9e005b3af09a9b33eed1/normal/1440.jpg"
   },
   {
-   "id": 2958053889,
+   "id": 1450370437,
    "c": "top",
    "src": "Yle Uutiset",
-   "u": "https://yle.fi/a/74-20260422?origin=rss",
-   "m": "4.12. 08:00",
-   "t": "Ruotsalaisprofessori ehdottaa palkkojen alentamista ratkaisuna Suomen velkakierteeseen",
-   "s": "Suomen ja Ruotsin velkakäyrät sojottavat täysin eri suuntiin. Tutkijan mukaan Suomessa on liikaa automaattisesti kasvavia julkisia menoja Ruotsiin verrattuna.",
-   "img": "https://img.img-cdn.yle.fi/crop_extract,w_1080,h_607,x_0,y_43/crop_fill,w_1200,h_628/f_auto/39-17469136b1018185b390/1796216981"
+   "u": "https://yle.fi/a/74-20259705?origin=rss",
+   "m": "4.12. 20:52",
+   "t": "”Elämä ei olisi mitään ilman pikkujouluja” – Vantaan legendaarinen bilepaikka ei jätä kylmäksi",
+   "s": "Kävimme katsomassa viime perjantai-illan pikkujoulumenoa yökerho Tulisuudelmassa Tikkurilassa Vantaalla.",
+   "img": "https://img.img-cdn.yle.fi/crop_extract,w_1920,h_1080,x_0,y_99/crop_fill,w_1200,h_628/f_auto/39-17454436b0d2dd04ad42/1796026505"
   },
   {
-   "id": 3194291541,
+   "id": 1829481762,
    "c": "top",
    "src": "Ilta-Sanomat",
-   "u": "https://www.is.fi/nhl/art-2000012452333.html",
-   "m": "4.12. 12:09",
-   "t": "Suomalaisen Anssin, 37, sovellus saa kiitosta – ”Aluksi ajattelin...”",
-   "s": "Anssi Kosunen kertoo, että käyttäjät kokevat ottelukoosteiden ”tulospiilon” tärkeäksi.",
-   "img": "https://images.sanoma-sndp.fi/a6abdfa7e994d223fb908cce045751ac/normal/1440.jpg"
+   "u": "https://www.is.fi/kotimaa/art-2000012458199.html",
+   "m": "4.12. 21:02",
+   "t": "Näin Karoliina Karf kertoo perheen pakomatkasta",
+   "s": "Kauan kateissa olleen perheen äiti kertoo näkemyksensä tapahtumista.",
+   "img": "https://images.sanoma-sndp.fi/bba257d9fd5ac8f2e7c8a2b1d4501ad6/normal/1440.jpg"
   },
   {
-   "id": 324220481,
+   "id": 1208670260,
    "c": "top",
    "src": "Iltalehti",
-   "u": "https://www.iltalehti.fi/ulkomaat/a/e6d00ca4-6403-4fd4-ad7e-dc79c7a7d742?utm_source=rss",
-   "m": "4.12. 00:14",
-   "t": "Uutta tietoa: Täältä Karfin perhe löytyi",
-   "s": "Norjan keskusrikospoliisi ei kommentoi tapausta. Viranomaisia pakoillut suomalainen Karfin perhe löytyi torstaina Norjan pääkaupungin Oslon läheiseltä Romeriken alueelta, kertoo…",
-   "img": "https://img.ilcdn.fi/3s6kXlOiboIXv7gtoo9DXl5i8x0=/1024x640/top/img-s3.ilcdn.fi/0bf405728888dc1075b08e41a45cbe8843b30efc71f4b6efb7a7564a42066145.jpg"
+   "u": "https://www.iltalehti.fi/talous/a/0aeab328-0d3f-4cc3-bc94-605dabf31e6d?utm_source=rss",
+   "m": "4.12. 20:20",
+   "t": "Katoavatko rahat huomaamatta? Tee verkkopankissa heti tämä toimenpide",
+   "s": "Tavoitteena taloudellinen riippumattomuus? Jasmin Hamid neuvoo tekemään verkkopankissa toimeenpiteen, joka voi tuntua inhottavalta. Jarkko Aho etsisi säästövaraa elintasokuluista, ja…",
+   "img": "https://img.ilcdn.fi/m7fFIjeS9XzKGLJu8gyGiWR1Bzg=/165x0:2835x2001/1024x640/top/img-s3.ilcdn.fi/58df8a16e7aa39a3fd947da718fe435bb6eb79e3f932d655d3a99d93ae32a85f.jpg"
   },
   {
-   "id": 781075609,
+   "id": 690123846,
+   "c": "popular",
+   "src": "Yle Uutiset",
+   "u": "https://yle.fi/a/74-20260677?origin=rss",
+   "m": "4.12. 15:46",
+   "t": "Analyysi: Kansliapäällikön syyllistäminen on Rydmanin poliittinen harhautus",
+   "s": "Hallituksella on kiire sanoutua irti ministeriön virkamiesten tekemästä sote-järjestöjen leikkauslistasta, kirjoittaa politiikan toimittaja Petri Raivio.",
+   "img": "https://img.img-cdn.yle.fi/crop_extract,w_5698,h_3205,x_35,y_759/crop_fill,w_1200,h_628/f_auto/39-16650926a3a5542ef02d/1782208073"
+  },
+  {
+   "id": 3759951521,
    "c": "sport",
    "src": "Yle Urheilu",
-   "u": "https://yle.fi/a/74-20260582?origin=rss",
-   "m": "4.12. 10:12",
-   "t": "Ampumahiihdon maailmancup jatkuu Hochfilzenissä – Yle seuraa naisten pikakisaa",
-   "s": "Hiihdon maailmancup jatkuu Trondheimissa ja ampumahiihdon Hochfilzenissä. Yle seuraa talvipäivää tässä artikkelissa.",
-   "img": "https://img.img-cdn.yle.fi/crop_extract,w_1704,h_958,x_0,y_0/crop_fill,w_1200,h_628/f_auto/39-12692236617e49e05397/1770881306"
+   "u": "https://yle.fi/a/74-20260670?origin=rss",
+   "m": "4.12. 17:26",
+   "t": "IIHF:ssä toiminut suomalainen ei usko, että CAS:n Venäjä-päätös oli korruptoitunut – arvioi, ettei MM-kisoja peruta",
+   "s": "Sampo Liusjärvi kuului 10 vuotta IIHF:n kurinpitovaliokuntaan. Lokakuussa liitto laittoi valiokunnan kokoonpanon täysin uusiksi. Syytä Liusjärvi ei tiedä.",
+   "img": "https://img.img-cdn.yle.fi/crop_extract,w_4000,h_2250,x_0,y_222/crop_fill,w_1200,h_628/f_auto/39-16526116a1cc238ec2f2/1780269652"
   },
   {
-   "id": 2791733883,
+   "id": 1333380971,
    "c": "economy",
    "src": "Ilta-Sanomat",
-   "u": "https://www.is.fi/taloussanomat/art-2000012455622.html",
-   "m": "3.12. 20:25",
-   "t": "Paavo Väyrynen hukkasi osake­kirjansa – ei voi myydä asuntoaan",
-   "s": "Paavo Väyrynen yrittää itse markkinoida Helsingin ydinkeskustassa sijaitsevaa arvoasuntoaan. Samanlaiseen pulaan joutui vuosi sitten Mikko Alatalo.",
-   "img": "https://images.sanoma-sndp.fi/10dbe1c022ecca787b315985fb59eed6/normal/1440.jpg"
+   "u": "https://www.is.fi/taloussanomat/art-2000012436021.html",
+   "m": "4.12. 16:30",
+   "t": "Tästä hitti­laitteesta tuli suomalaisten suosikki – suosio jatkuu talvellakin",
+   "s": "Suomalaiset ovat jäätelökansaa. Jäätelökoneiden suosio ei ole laantunut talven tullen, vaan niiden myynti on kasvanut reippaasti.",
+   "img": "https://images.sanoma-sndp.fi/0b6324f83c8cdf9c4d129470be925c70/normal/1440.jpg"
   },
   {
-   "id": 3168246807,
+   "id": 1603129889,
    "c": "top",
    "src": "Yle Uutiset",
-   "u": "https://yle.fi/a/74-20252861?origin=rss",
-   "m": "4.12. 09:40",
-   "t": "SDP esitteli säästökohteensa: leikkauksia julkiseen sektoriin ja soteen",
-   "s": "SDP julkaisi ehdotuksensa ensi vaalikauden sopeutuksista. Puolue esittää 5 miljardin menoleikkauksia ja vajaan 4 miljardin verotoimia.",
-   "img": "https://img.img-cdn.yle.fi/crop_extract,w_4096,h_2304,x_0,y_266/crop_fill,w_1200,h_628/f_auto/39-17430896b0597e4b440f/1795528784"
+   "u": "https://yle.fi/a/74-20260683?origin=rss",
+   "m": "4.12. 19:19",
+   "t": "Juha Kivelä jättää PKO:n toimitusjohtajan tehtävän – taustalla tiedot epäasiallisesta käytöksestä",
+   "s": "Toimitusjohtaja Juha Kivelän aika PKO:n johdossa päättyi perjantaina. Kivelä ilmoitti päätöksensä PKO:n hallintoneuvoston ylimääräisessä kokouksessa.",
+   "img": "https://img.img-cdn.yle.fi/crop_extract,w_3740,h_2103,x_0,y_1124/crop_fill,w_1200,h_628/f_auto/39-17353226af1ca9e987cd/1794231415"
   },
   {
-   "id": 1541489505,
+   "id": 610036039,
    "c": "top",
    "src": "Ilta-Sanomat",
-   "u": "https://www.is.fi/politiikka/art-2000012456373.html",
-   "m": "4.12. 12:01",
-   "t": "Sdp julkisti talous­listansa: miljardien vero­moukari, koti­hoidon tukeen heikennys, Kela-korvaukset leikkuriin",
-   "s": "Sdp ei kiristäisi pieni- ja keskituloisten ansiotuloverotusta. Lindtman uhkasi sote-järjestöiltä leikkaavaa hallitusta välikysymyksellä.",
-   "img": "https://images.sanoma-sndp.fi/aa30e300cf420ac670faa2023b301257/normal/1440.jpg"
+   "u": "https://www.is.fi/paakirjoitus/art-2000012456957.html",
+   "m": "4.12. 21:00",
+   "t": "Pääkirjoitus: Poliitikkojen pitää pystyä parempaan – kaasu pohjaan Suomi",
+   "s": "Viimeinen sammuttaa valot -tunnelmasta pitää päästä pikaisesti irti.",
+   "img": "https://images.sanoma-sndp.fi/8a4442744f59c518d61474384fee706e/normal/1440.jpg"
   },
   {
-   "id": 3278423121,
+   "id": 213452164,
    "c": "top",
    "src": "Iltalehti",
-   "u": "https://www.iltalehti.fi/kotimaa/a/46263847-a0d2-4781-b27c-64f6671c9a89?utm_source=rss",
-   "m": "4.12. 11:38",
-   "t": "Pizzeria poltettiin Taipalsaaressa – 26-vuotias mies vangittu",
-   "s": "Poliisi epäilee, että mies sytytti pizzerian tuleen tahallaan. Poliisi epäilee 26-vuotiasta miestä viimeviikkoisen pizzeriapalon sytyttämisestä Taipalsaaressa. Etelä-Karjalan käräjäoikeus…",
-   "img": "https://img.ilcdn.fi/_OwlXpwzu7n9G6sgTGAX1juFKIg=/1024x640/top/img-s3.ilcdn.fi/8e36c6061dae099d7fa2f307c35f87b0d38d7480b5e2d45e8a1f716f72e8a022.png"
+   "u": "https://www.iltalehti.fi/kotimaa/a/d305eb6f-a2f7-4cf1-b51f-45b1bab5860a?utm_source=rss",
+   "m": "4.12. 20:16",
+   "t": "“Oikein itkettää” – Karfien tuttu lataa suorat sanat perheen tilanteesta",
+   "s": "Karfin perheen vuosikymmenen ajan tuntenut Peter Albäck sai Tommy Karfilta kaksi kirjettä pakomatkan aikana. Keskustan entinen ruotsinkielisen piirin puheenjohtaja, Karfin perheen tuntenut…",
+   "img": "https://img.ilcdn.fi/z1VzAlR_DE7XonDLqqMKsy-p74s=/1024x640/top/img-s3.ilcdn.fi/d1e8058a815f8bee4a3cee152a7992f25a2ead1f3c857d50247b34802019e56c.jpg"
   },
   {
-   "id": 4162481810,
-   "c": "sport",
-   "src": "Yle Urheilu",
-   "u": "https://yle.fi/a/74-20260563?origin=rss",
-   "m": "4.12. 10:01",
-   "t": "Utah Jazz palasi tappioiden tielle",
-   "s": "Utah hävisi Portlandille. Lauri Markkanen on edelleen loukkaantuneena.",
-   "img": "https://img.img-cdn.yle.fi/crop_extract,w_5307,h_2985,x_0,y_181/crop_fill,w_1200,h_628/f_auto/39-17476836b12741ea8c88/1796371809"
-  },
-  {
-   "id": 743805462,
-   "c": "economy",
-   "src": "Ilta-Sanomat",
-   "u": "https://www.is.fi/taloussanomat/art-2000012455538.html",
-   "m": "3.12. 19:15",
-   "t": "Lidl muuttaa ilta-aleaan",
-   "s": "Lidl pienentää hävikkituotteiden ilta-alennusta, mutta samalla alennusten piiriin tulee uusia tuotteita.",
-   "img": "https://images.sanoma-sndp.fi/d4c4526a3dfb5a45c5ea0a40b7bd240f/normal/1440.jpg"
-  },
-  {
-   "id": 1446504827,
-   "c": "top",
+   "id": 741108995,
+   "c": "popular",
    "src": "Yle Uutiset",
-   "u": "https://yle.fi/a/74-20260261?origin=rss",
-   "m": "4.12. 09:00",
-   "t": "Suomessa vaietaan totuudesta metsäteollisuudessa, sanovat tutkijat",
-   "s": "Koneen säätiö pyysi viittä tutkijaa kertomaan, mitä metsäteollisuudessa on meneillään. Heidän viestinsä on selvä: muutos on välttämätön ja siitä pitää puhua.",
-   "img": "https://img.img-cdn.yle.fi/crop_extract,w_1919,h_1080,x_0,y_0/crop_fill,w_1200,h_628/f_auto/39-17472286b112fe96a977/1796288661"
+   "u": "https://yle.fi/a/74-20260568?origin=rss",
+   "m": "4.12. 14:31",
+   "t": "Venäjä kutsui Ranskan ja Britannian lähettiläät puhutteluun valeuutisen takia – Hanna Smith: ”Siinä on kaikki pielessä”",
+   "s": "Venäläiset mediat levittivät valeuutista, jonka mukaan Britannian ja Ranskan päämiehet juonivat Kaliningradin valtausta. Kreml ei usko väitteitä väärennöksestä.",
+   "img": "https://img.img-cdn.yle.fi/crop_extract,w_8640,h_4860,x_0,y_244/crop_fill,w_1200,h_628/f_auto/39-17477916b129e862b249/1796382536"
   },
   {
-   "id": 3407068765,
-   "c": "top",
-   "src": "Ilta-Sanomat",
-   "u": "https://www.is.fi/menaiset/tyyli/art-2000012440982.html",
-   "m": "4.12. 12:00",
-   "t": "Julian, 22, hiukset olivat pahasti vaurioituneet ja rutikuivat – sitten hän teki muutoksen, ja nyt tukkaa kehutaan jatkuvasti",
-   "s": "Julia luuli, ettei koskaan saisi luonnonkiharoitaan kukoistamaan. Sitten hän antoi mahdollisuuden vanhalle trendille – ja yllättyi itsekin, miten hurja muutos on ollut.",
-   "img": "https://images.sanoma-sndp.fi/605558b2b35d1dcde1b26cbfce099df2/normal/1440.jpg"
-  },
-  {
-   "id": 801619990,
-   "c": "top",
-   "src": "Iltalehti",
-   "u": "https://www.iltalehti.fi/politiikka/a/a3cb6aae-4e38-4c4a-bc38-102a0d04e841?utm_source=rss",
-   "m": "4.12. 11:12",
-   "t": "Väite: Valtuutetun muutaman minuutin puhe saattoi maksaa veron­maksajille yli 19 000 euroa",
-   "s": "Helsingin kaupunginvaltuuston kokous meni yliajalle muutamalla minuutilla. Venyneestä kokouksesta maksetaan valtuutetuille korotettua kokouspalkkiota. Kaupunginvaltuutettu Harry…",
-   "img": "https://img.ilcdn.fi/DCu6VGfxrN_QYUIs190vX9K9jjk=/1024x640/top/img-s3.ilcdn.fi/03e7b5e7f9ce7efbf32adb0ae48cc046b3e4a449b97df9a3a08d4a13285f277c.jpg"
-  },
-  {
-   "id": 3773828901,
+   "id": 2678117030,
    "c": "sport",
    "src": "Yle Urheilu",
-   "u": "https://yle.fi/a/74-20260543?origin=rss",
-   "m": "4.12. 07:57",
-   "t": "Harvinainen hetki NHL:ssä: Minnesotan ruotsalainen maalivahti maalinteossa",
-   "s": "Minnesotan maalivahti Jesper Wallstedt loisti tekemällä maalin jääkiekon NHL:ssä.",
-   "img": "https://img.img-cdn.yle.fi/crop_extract,w_4661,h_2621,x_0,y_122/crop_fill,w_1200,h_628/f_auto/39-17476556b1260ff5635e/1796366648"
+   "u": "https://yle.fi/a/74-20260717?origin=rss",
+   "m": "4.12. 16:27",
+   "t": "Tuukka Taponen päihitti tallitoverinsa ensimmäisessä F2-sarjan aika-ajossaan",
+   "s": "Taponen sai näyttöpaikan F2-auton ratissa jo tämän kauden viimeiseen kilpailuun.",
+   "img": "https://img.img-cdn.yle.fi/crop_extract,w_8283,h_4659,x_0,y_171/crop_fill,w_1200,h_628/f_auto/39-153163768dd778c063dd/1759344571"
   },
   {
-   "id": 1151326719,
+   "id": 3136744869,
    "c": "economy",
    "src": "Ilta-Sanomat",
-   "u": "https://www.is.fi/taloussanomat/art-2000012446865.html",
-   "m": "3.12. 18:15",
-   "t": "Postilla on nyt kädet täynnä töitä – paketti­auto­maatteihin kokeillaan uutta konstia",
-   "s": "Black Fridayn ostokset vyöryvät nyt Postin logistiikkakeskukseen Vantaalle. IS kävi katsomassa, miten valtavasta pakettimäärästä selvitään.",
-   "img": "https://images.sanoma-sndp.fi/35c041a24c7314e9dec0b9143a133025/normal/1440.jpg"
+   "u": "https://www.is.fi/taloussanomat/art-2000012458239.html",
+   "m": "4.12. 16:09",
+   "t": "Iso mediakauppa Suomessa",
+   "s": "Kaleva Media ostaa Hilla Groupilta 27 mediaa.",
+   "img": "https://www.is.fi/taloussanomat-og-1920x1920.png"
   }
  ],
  "en": [
@@ -337,10 +357,10 @@
    "c": "world",
    "src": "BBC News",
    "u": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-   "m": "4.12. 11:21",
-   "t": "Five dead in serious incident at Russian nuclear centre, officials say",
-   "s": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b542/live/07a81670-efc8-11f1-99a1-253766e7ad8b.jpg"
+   "m": "4.12. 20:19",
+   "t": "Five killed in explosion at Russian nuclear centre, officials say",
+   "s": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg"
   },
   {
    "id": 2801007500,
@@ -353,34 +373,34 @@
    "img": "https://i.guim.co.uk/img/media/25baeec4fecadd21c242ea5a6631fb74e459694b/408_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=ad03db6240481dda6fc5e1be43e6a621"
   },
   {
-   "id": 1298389535,
+   "id": 1008056307,
    "c": "world",
    "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/4/philippine-vp-duterte-blasts-persecution-at-impeachment-trial?traffic_source=rss",
-   "m": "4.12. 11:39",
-   "t": "Philippine VP Duterte blasts ‘persecution’ at impeachment trial",
-   "s": "Duterte faces questions about her wealth, business and real estate holdings while taking the stand for the first time.",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-04T070004Z_852498025_RC2T0PA0USA6_RTRMADP_3_PHILIPPINES-POLITICS-1796371352.jpg?resize=1920%2C1440"
+   "u": "https://www.aljazeera.com/news/2026/12/4/us-judge-says-kennedy-center-can-close-in-bump-for-trump?traffic_source=rss",
+   "m": "4.12. 20:53",
+   "t": "US judge says Kennedy Center can close in bump for Trump",
+   "s": "Renovation of performing arts venue one of several efforts Trump has made to transform US capital in his likeness.",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b13009c-1796407452.jpg?resize=1920%2C1440"
   },
   {
-   "id": 161568156,
+   "id": 3815301636,
    "c": "world",
    "src": "NPR",
-   "u": "https://www.npr.org/2026/12/04/g-s1-156673/pedro-pascal-pantone-anthropic-baseball-caine-buffett-news-quiz",
-   "m": "4.12. 12:00",
-   "t": "What has an AI company done now?! The quiz has the answer",
-   "s": "Plus: deaths, airports, baseball and more!",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5654x3182+0+0/resize/5654x3182!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2e%2Fbe%2F00f048e14614ad76a62d6fc6be53%2Ftaylor-pedro-micheal.jpg"
+   "u": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
+   "m": "4.12. 21:33",
+   "t": "John Bolton sentenced to 6 months in prison over sharing classified materials",
+   "s": "Bolton was a former national security adviser to President Trump who later became a staunch critic of the president.",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x683+0+0/resize/1024x683!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3d%2F18%2Fca75d01f4dbd92a24b149197226a%2Fgettyimages-2308240548.jpg"
   },
   {
-   "id": 3233237812,
+   "id": 351796116,
    "c": "world",
    "src": "BBC News",
-   "u": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-   "m": "4.12. 09:16",
-   "t": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-   "s": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg"
+   "u": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+   "m": "4.12. 20:24",
+   "t": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "s": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg"
   },
   {
    "id": 3692792816,
@@ -393,34 +413,34 @@
    "img": "https://i.guim.co.uk/img/media/939cd5976aca74143903331f81b3b55a06f4b670/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=dfdd8291d3169a995f8cbf6dc2c5ed78"
   },
   {
-   "id": 455028661,
+   "id": 692501479,
    "c": "world",
    "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/sports/2026/12/4/blazers-rally-from-18-down-to-beat-jazz-in-nba-heat-and-cavaliers-also-win?traffic_source=rss",
-   "m": "4.12. 11:32",
-   "t": "Blazers rally from 18 down to beat Jazz in NBA; Heat and Cavaliers also win",
-   "s": "Portland Trail Blazers beat Utah Jazz 118-109 in NBA as Deni Avdija shines. Miami Heat and Cleveland Cavaliers also win.",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2308181486-1796372209.jpg?resize=1200%2C675"
+   "u": "https://www.aljazeera.com/news/2026/12/4/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme?traffic_source=rss",
+   "m": "4.12. 20:47",
+   "t": "What is Sarov, and why is it central to Russia’s nuclear weapons programme?",
+   "s": "Sarov, a closed Russian city, remains shrouded in secrecy following a deadly blast at its nuclear research facility.",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b12f612-1796404754.jpg?resize=1200%2C630"
   },
   {
-   "id": 367935547,
+   "id": 2205614040,
    "c": "world",
    "src": "NPR",
-   "u": "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping",
-   "m": "4.12. 12:00",
-   "t": "AI agents can save you money — but this is what you have to give up",
-   "s": "Getting the most out of agents requires handing over more privacy to tech companies with a mixed record on user data.",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1552x1160+0+0/resize/1552x1160!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F59%2F9a%2Fd7625ce346948e93faa9d57262b0%2Fbob-lindsey.jpg"
+   "u": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
+   "m": "4.12. 19:45",
+   "t": "Planes drop leaflets over Havana calling for free Cuban elections",
+   "s": "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government…",
+   "img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6065247"
   },
   {
-   "id": 1277431293,
+   "id": 1556186866,
    "c": "world",
    "src": "BBC News",
-   "u": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
-   "m": "4.12. 06:38",
-   "t": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-   "s": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c48f/live/251f4960-eefd-11f1-a5b4-fff2d6983830.jpg"
+   "u": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+   "m": "4.12. 21:07",
+   "t": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+   "s": "Trump's former national security adviser is sentenced to six months in prison.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c25/live/524418d0-f015-11f1-99b6-a35a62fa4264.jpg"
   },
   {
    "id": 2349986644,
@@ -433,34 +453,34 @@
    "img": "https://i.guim.co.uk/img/media/2927bda3936aef3cb13feb7f94e4beae2022d4e5/726_0_2774_2219/master/2774.jpg?width=140&quality=85&auto=format&fit=max&s=5b793c73b26162838344a374437108bc"
   },
   {
-   "id": 378823068,
+   "id": 3387771165,
    "c": "world",
    "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/4/philippine-vp-sara-duterte-testifies-at-impeachment-trial?traffic_source=rss",
-   "m": "4.12. 11:23",
-   "t": "Philippine VP Sara Duterte testifies at impeachment trial",
-   "s": "Protesters gathered outside the Senate demanding Philippine Vice President's conviction.",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796375776.jpg?resize=1920%2C1080&quality=80"
+   "u": "https://www.aljazeera.com/news/2026/12/4/democrats-secure-260-seats-in-us-house-the-most-in-more-than-30-years?traffic_source=rss",
+   "m": "4.12. 20:46",
+   "t": "Democrats secure 260 seats in US House – the most in more than 30 years",
+   "s": "The win in a rural district in Minnesota will help set up a contentious final two years of Trump’s presidency.",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6aff532d36231-1795117869.jpg?resize=1920%2C1440"
   },
   {
-   "id": 3491959127,
+   "id": 318148178,
    "c": "world",
    "src": "NPR",
-   "u": "https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries",
-   "m": "4.12. 12:00",
-   "t": "They left Iraq for a better life. They died on the front lines of Russia's war",
-   "s": "Lured by the promise of big paychecks, or tricked by recruiters, Iraqis seeking a better life abroad find themselves fighting, and dying, on the front lines of Russia's war on Ukraine.",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4500x3000+0+0/resize/4500x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fba%2Ff3%2F4075766a4ff69dca9e482350d8ae%2F20261004-dsc05551.jpg"
+   "u": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
+   "m": "4.12. 19:42",
+   "t": "FBI interviews former USAID officials about documents newly posted on agency website",
+   "s": "The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted — and the FBI interviewed some of the…",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1688+0+200/resize/3000x1688!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F95%2Fce%2Fec0dee0b4354ac832502bb0fb1f0%2Fgettyimages-1359725650.jpg"
   },
   {
-   "id": 2486758923,
+   "id": 1277431293,
    "c": "world",
    "src": "BBC News",
-   "u": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-   "m": "4.12. 09:12",
-   "t": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
-   "s": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg"
+   "u": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+   "m": "4.12. 06:38",
+   "t": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+   "s": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c48f/live/251f4960-eefd-11f1-a5b4-fff2d6983830.jpg"
   },
   {
    "id": 2021242548,
@@ -473,34 +493,34 @@
    "img": "https://i.guim.co.uk/img/media/db28896c46b164521366125adf3b7baafbabdb1c/159_544_6092_4874/master/6092.jpg?width=140&quality=85&auto=format&fit=max&s=a9c9105bb7246019eecea9ceda4f30d0"
   },
   {
-   "id": 2609825226,
+   "id": 450088807,
    "c": "world",
    "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-vietnam-train?traffic_source=rss",
-   "m": "4.12. 11:09",
-   "t": "Man rescued from railway tracks seconds before train passes in Vietnam",
-   "s": "A man in Vietnam risked his life to pull an unconscious motorcyclist from railway tracks seconds before a train passed.",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796375339.jpg?resize=1920%2C1080&quality=80"
+   "u": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss",
+   "m": "4.12. 20:31",
+   "t": "Trump’s ex-national security adviser Bolton sentenced to six months in prison",
+   "s": "Top Trump critic, who served in president's first term, pleaded guilty to mishandling classified info in June.",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b13086e-1796409454.jpg?resize=1920%2C1440"
   },
   {
-   "id": 2353159730,
+   "id": 2913015840,
    "c": "world",
    "src": "NPR",
-   "u": "https://www.npr.org/2026/12/04/nx-s1-6060041/morning-news-brief",
-   "m": "4.12. 11:42",
-   "t": "Morning news brief",
-   "s": "Nvidia CEO Jensen Huang faced extensive questions during a contentious Senate hearing, NSA warns AI labs have discovered a potential threat to encryption, fears grow that U.S.-Iran war is…",
-   "img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6060041"
+   "u": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
+   "m": "4.12. 18:21",
+   "t": "Moscow demands the release of a Russian TV journalist in ICE custody",
+   "s": "\"If Washington does not immediately release our journalist ... the Russian side will be compelled to act in accordance with the principle of reciprocity,\" said a Foreign Ministry…",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/8256x5504!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F59%2F86%2Fb40dce1b4f1282e567c4e7be5a61%2Fgettyimages-2304153829.jpg"
   },
   {
-   "id": 3296968380,
+   "id": 1503634694,
    "c": "world",
    "src": "BBC News",
-   "u": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
-   "m": "4.12. 06:22",
-   "t": "Exiled opposition leader Edmundo González returns to Venezuela",
-   "s": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b65/live/158f41d0-ef9d-11f1-9475-63e4841fc6c1.jpg"
+   "u": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
+   "m": "4.12. 20:34",
+   "t": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
+   "s": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fbb/live/dfdfac00-f000-11f1-8e99-17a57ee02872.jpg"
   },
   {
    "id": 3478940231,
@@ -513,64 +533,64 @@
    "img": "https://i.guim.co.uk/img/media/7f06549c266d5b302d168b57dc64604d8dae427a/295_14_2361_1888/master/2361.jpg?width=140&quality=85&auto=format&fit=max&s=102aec952785424068c68a70ba4dfd01"
   },
   {
-   "id": 2061821146,
+   "id": 1685658775,
    "c": "world",
    "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss",
-   "m": "4.12. 11:09",
-   "t": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
-   "s": "UN says Israeli restrictions hampering relief efforts. Board of Peace reports allegations against Hamas.",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1266a391fe1-1796368035.jpg?resize=1920%2C1440"
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/4/jerusalem-daily-newborn-dies-of-cold-in-gaza?traffic_source=rss",
+   "m": "4.12. 20:12",
+   "t": "Jerusalem Daily: Newborn dies of cold in Gaza",
+   "s": "A newborn dies from the cold in a Gaza tent as the international stabilisation force prepares to deploy.",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796407912.jpg?resize=1920%2C1080&quality=80"
   },
   {
-   "id": 2823296877,
+   "id": 886055093,
    "c": "world",
    "src": "NPR",
-   "u": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
-   "m": "4.12. 09:12",
-   "t": "Head of Nobel Peace Prize committee won't get second term in rare move",
-   "s": "The move follows claims by President Trump that the peace prize is political and tied to the Norwegian government. Trump has long coveted for himself what is considered one of the world's…",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F59%2F2f%2Fcd7b878d4c21819d443b9e39c35c%2Fap26337405894437.jpg"
+   "u": "https://www.npr.org/2026/12/04/nx-s1-6063485/remembering-oscar-winning-actor-michael-caine",
+   "m": "4.12. 17:33",
+   "t": "Remembering Oscar-winning actor Michael Caine",
+   "s": "Caine, who died on Dec. 1, appeared in more than 100 films over the course of his career, including Alfie, The Ipcress File and The Dark Knight Batman films. Originally broadcast in 1992…",
+   "img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6063485"
   },
   {
-   "id": 3377419285,
+   "id": 1680834900,
    "c": "world",
    "src": "BBC News",
-   "u": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-   "m": "4.12. 03:41",
-   "t": "Carney abandons 2030 climate target as his major projects bill advances",
-   "s": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28e8/live/0562ea60-ef65-11f1-8d3a-df41663ad6e4.jpg"
+   "u": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+   "m": "4.12. 20:33",
+   "t": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+   "s": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg"
   },
   {
-   "id": 1685526506,
+   "id": 3177137102,
    "c": "world",
    "src": "The Guardian",
-   "u": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
-   "m": "4.12. 07:24",
-   "t": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
-   "s": "Prime minister says the certainties around previous climate plan are now ‘long gone’ as he outlines strategy favouring investments over regulations Mark Carney has said Canada will miss its…",
-   "img": "https://i.guim.co.uk/img/media/4c88d1add099c6c3b3ded55639b8edc0d08fe00e/488_0_5807_4648/master/5807.jpg?width=140&quality=85&auto=format&fit=max&s=6a367353f78b6f4d6d6f1c95863c4e81"
+   "u": "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima",
+   "m": "4.12. 20:38",
+   "t": "Thousands flock to Cuban beach in search of shipwreck’s washed-up goods",
+   "s": "Chocolate, beer, cigarettes and electrical goods were among items strewn along coast after cargo ship sank in storm Thousands of people flocked this week to a stretch of beach west of…",
+   "img": "https://i.guim.co.uk/img/media/ebebc565ec82a1c289e6608173daf90e18ebd4cf/884_0_6688_5350/master/6688.jpg?width=140&quality=85&auto=format&fit=max&s=61ca110d502a3d6f2681efeb35266c8e"
   },
   {
-   "id": 4194136846,
+   "id": 1502011762,
    "c": "world",
    "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss",
-   "m": "4.12. 10:54",
-   "t": "Fire at Russian nuclear research centre kills five, no wider risk reported",
-   "s": "Emergency services say radiation levels are within normal range after incident.",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/2025-10-15T084333Z_1290572051_RC24CHAQ6SER_RTRMADP_3_RUSSIA-ENERGY-1796374611.jpg?resize=1920%2C1440"
+   "u": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss",
+   "m": "4.12. 20:00",
+   "t": "Ukraine’s Western allies vow tougher clampdown on Russia’s ‘shadow fleet’",
+   "s": "Statement after Paris meeting says countries to impose stricter inspections, sanctions, interdictions on oil tankers.",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/10/getty_6ac70da84f-1791430056.jpg?resize=1920%2C1440"
   },
   {
-   "id": 3292177018,
+   "id": 3491235649,
    "c": "world",
    "src": "NPR",
-   "u": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
-   "m": "4.12. 08:32",
-   "t": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
-   "s": "González, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to…",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4652x3101+0+0/resize/4652x3101!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd8%2F91%2F4d1f6abe4220b06d0eb30cb14ec5%2Fap26338101535871.jpg"
+   "u": "https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission",
+   "m": "4.12. 16:25",
+   "t": "East Potomac's future is unclear. Golfers keep showing up, with tees and trash bags",
+   "s": "East Potomac Park in D.C. is open under a judge's order, but without a golf course operator. Residents have stepped in to collect trash alongside other efforts to save the beloved park.",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5834x3889+0+0/resize/5834x3889!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F96%2F7a%2F896f9686459d9efc335c68c08ed8%2F20261110-cvh-30203.jpg"
   }
  ]
 }
