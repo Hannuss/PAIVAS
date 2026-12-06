@@ -1,54 +1,104 @@
 {
  "fi": [
   {
-   "id": 3533767035,
+   "id": 2732138862,
    "c": "top",
    "src": "Yle Uutiset",
-   "u": "https://yle.fi/a/74-20260816?origin=rss",
-   "m": "6.12. 00:34",
-   "t": "Venäjän drooni iski joulukuusen luokse kerääntyneeseen väkijoukkoon Ukrainassa",
-   "s": "Ilmeisesti Donald Trumpia näpäyttäen Zelenskyi totesi joidenkin kutsuvan venäläisiä ”ystäviksi” samalla, kun nämä suuntaavat aseensa lapsiin.",
-   "img": "https://img.img-cdn.yle.fi/crop_fill,w_1200,h_628/f_auto/39-12692236617e49e05397"
+   "u": "https://yle.fi/a/74-20260831?origin=rss",
+   "m": "6.12. 08:08",
+   "t": "Hyvää itsenäisyyspäivää! Presidentti laski seppeleen sankarihaudalle Hietaniemen hautausmaalla",
+   "s": "Seuraamme itsenäisyyspäivän juhlallisuuksia tässä päivittyvässä jutussa.",
+   "img": "https://img.img-cdn.yle.fi/crop_extract,w_6000,h_3375,x_0,y_500/crop_fill,w_1200,h_628/f_auto/39-17482196b15116228d1e/1796542893"
   },
   {
-   "id": 2984564610,
+   "id": 3916025071,
    "c": "top",
    "src": "Ilta-Sanomat",
-   "u": "https://www.is.fi/ulkomaat/art-2000012460049.html",
-   "m": "6.12. 02:36",
-   "t": "Hai hyökkäsi surffarin kimppuun Australiassa: Ihmis­jäännöksiä löydetty",
-   "s": "Tapahtumapaikalta on löytynyt myös surffilaudan palanen.",
-   "img": "https://www.is.fi/og-1920x1920.png"
+   "u": "https://www.is.fi/yleisurheilu/art-2000012460191.html",
+   "m": "6.12. 11:22",
+   "t": "Therese Johaug hyytyi maratonilla – Norjasta karu tieto",
+   "s": "Entinen hiihtotähti on kovassa juoksukunnossa.",
+   "img": "https://images.sanoma-sndp.fi/2adf4537923aa9d26c55422d6513037b/normal/1440.jpg"
   },
   {
-   "id": 1473340247,
+   "id": 2647629889,
    "c": "top",
    "src": "Iltalehti",
-   "u": "https://www.iltalehti.fi/ulkomaat/a/e90b448b-0eeb-419d-a388-a3203a5ea036?utm_source=rss",
-   "m": "6.12. 02:33",
-   "t": "Sotilaan alastonkuvat vietiin kännykästä – Tiukka varoitus Venäjästä",
-   "s": "Tavalliset ihmiset voivat joutua Venäjän kiristyksen kohteeksi, varoittaa Viro. Venäjä kerää muiden maiden siviilien puhelimista arkaluonteista materiaalia, varoittaa Viro. Virossa on…",
-   "img": "https://img.ilcdn.fi/AhnFRKqX1rAAbTbcVp-h4Gdjt4c=/1024x640/top/img-s3.ilcdn.fi/6dbe85b3b8782c0743fa0cb9c7dec2125b79e2ceac5ba4d704919c28120291ed.jpg"
+   "u": "https://www.iltalehti.fi/ulkomaat/a/4447f19e-a4b6-4941-b23f-86ade1231d46?utm_source=rss",
+   "m": "17.11. 11:53",
+   "t": "Lukašenkalta terveiset suomalaisille – IL seuraa sotaa",
+   "s": "Iltalehti seuraa Ukrainan sotaa ja sen seurauksia hetki hetkeltä. Aiemmat liveseurannat löydät täältä, täältä, täältä, täältä, täältä, täältä, täältä ja täältä.",
+   "img": "https://img.ilcdn.fi/4lttfJbjRmw69pLL-ZKrz0q-Uh0=/1024x640/top/img-s3.ilcdn.fi/2c09d98a2021a314b88484ea9cde303ff45c148a0c6eb65df81969aa78ed139a.jpg"
   },
   {
-   "id": 494426097,
+   "id": 4142494325,
    "c": "popular",
    "src": "Yle Uutiset",
-   "u": "https://yle.fi/a/74-20260804?origin=rss",
-   "m": "5.12. 21:20",
-   "t": "”Jymäkät tunnusmerkistöt” – oikeusoppinut avaa Karfin perheen tapauksen rikosnimikkeitä",
-   "s": "Rikosoikeuden apulaisprofessori Tatu Hyttinen arvioi Karfien tapausta Ylelle yleisellä tasolla.",
-   "img": "https://img.img-cdn.yle.fi/crop_extract,w_4752,h_2673,x_0,y_99/crop_fill,w_1200,h_628/f_auto/39-17480286b12db8cebbbc/1796398604"
+   "u": "https://yle.fi/a/74-20260616?origin=rss",
+   "m": "6.12. 07:00",
+   "t": "Presidentti Stubb antoi ylennyksen yli 3 000 reserviläiselle – katso koneesta, onko joukossa sinun tuttujasi",
+   "s": "Katso Ylen Suomi-koneesta, ketkä reserviläisistä saivat itsenäisyyspäivänä ylennyksen. Voit hakea tietoja nimen, paikkakunnan tai sotilasarvon perusteella.",
+   "img": "https://img.img-cdn.yle.fi/crop_extract,w_3839,h_2160,x_0,y_0/crop_fill,w_1200,h_628/f_auto/39-17480176b12d28d12bfb/1796395733"
   },
   {
-   "id": 2092643616,
+   "id": 2522263899,
    "c": "sport",
    "src": "Yle Urheilu",
-   "u": "https://yle.fi/a/74-20260814?origin=rss",
-   "m": "6.12. 00:20",
-   "t": "Kommentti: Suomen suuri MM-unelma mureni Tarantossa – seuraaviin kisoihin Helmarit kuuluu, kiitos Fifan muutosvimman",
-   "s": "Vuoden 2031 MM-kisoihin Helmarit kuuluu, jos se pysyy kehityksen kelkassa mukana. Siinä toki riittää työnsarkaa, kirjoittaa Yle Urheilun Mika Halonen.",
-   "img": "https://img.img-cdn.yle.fi/crop_extract,w_6274,h_3529,x_0,y_318/crop_fill,w_1200,h_628/f_auto/39-17481946b1483e914c52/1796506621"
+   "u": "https://yle.fi/a/74-20260843?origin=rss",
+   "m": "6.12. 10:28",
+   "t": "Miten käy yhdistetyn miesten mäkikisassa? Yle seuraa talviurheilupäivää",
+   "s": "Yle seuraa tässä artikkelissa itsenäisyyspäivän talviurheilua.",
+   "img": "https://img.img-cdn.yle.fi/crop_extract,w_6144,h_3456,x_0,y_0/crop_fill,w_1200,h_628/f_auto/39-17482266b151aae37abd/1796545238"
+  },
+  {
+   "id": 1947173374,
+   "c": "economy",
+   "src": "Ilta-Sanomat",
+   "u": "https://www.is.fi/taloussanomat/art-2000012454738.html",
+   "m": "6.12. 07:20",
+   "t": "Lapsiperhe uskoi naapurin puheet sala­remontista – seurauksena 112 000 euron lasku",
+   "s": "Lapsiperhe uskoi huhupuheita salaremontista. Kalliiksi tuli.",
+   "img": "https://images.sanoma-sndp.fi/cd09e410ca624614ec899993a09245c7/normal/1440.jpg"
+  },
+  {
+   "id": 3861486232,
+   "c": "top",
+   "src": "Yle Uutiset",
+   "u": "https://yle.fi/a/74-20260347?origin=rss",
+   "m": "6.12. 05:30",
+   "t": "Poikkeuksellisen menestyneet nuoret raivasivat tiensä Linnan juhliin",
+   "s": "Nämä nuoret naiset ovat jo tehneet uraa nuorisovaltuustossa sekä vaikuttajina. Tulevaisuudessa he tähtäävät vielä korkeammalle.",
+   "img": "https://img.img-cdn.yle.fi/crop_extract,w_3555,h_2000,x_0,y_0/crop_fill,w_1200,h_628/f_auto/39-17477136b128113dbed6/1796374939"
+  },
+  {
+   "id": 1727779814,
+   "c": "top",
+   "src": "Ilta-Sanomat",
+   "u": "https://www.is.fi/urheilu/art-2000012438350.html",
+   "m": "6.12. 11:10",
+   "t": "Kaikki näytti jo hyvältä – sitten eläinsairaalasta tuli puhelu, joka murskasi Katrin toivon",
+   "s": "Katri Valtari sai kokea ystäviensä kanssa elämänsä suurimpia ilonhetkiä loppukesällä. Vain kolme kuukautta myöhemmin edessä oli raskas luopuminen.",
+   "img": "https://images.sanoma-sndp.fi/d5404517ff99d66714b690b094ed4e24/normal/1440.jpg"
+  },
+  {
+   "id": 1405812192,
+   "c": "top",
+   "src": "Iltalehti",
+   "u": "https://www.iltalehti.fi/saauutiset/a/05875ad0-40c0-4f5b-b02d-ddc26957cb93?utm_source=rss",
+   "m": "6.12. 11:07",
+   "t": "Hämmentävä tilanne: Rantaloma­kohteessa pian pakkasta",
+   "s": "Keskiviikkona kirvelevät pakkaset kapuavat Suomeenkin, mutta ennen sitä on luvassa jotakin harvinaista. Euroopan säätilat pyörähtävät pian nurin perin. Kun Suomessa on leuto joulukuu…",
+   "img": "https://img.ilcdn.fi/DD4poRpFeK6FyRsOtwYEXwII4kE=/1024x640/top/img-s3.ilcdn.fi/dbfd55ce5699e74d5a980706b283bc220bf3a7ae3dc792da6cd50b779457c14a.jpg"
+  },
+  {
+   "id": 1752406488,
+   "c": "sport",
+   "src": "Yle Urheilu",
+   "u": "https://yle.fi/a/74-20260834?origin=rss",
+   "m": "6.12. 09:16",
+   "t": "Emil Larmi onnistui maalinteossa Ruotsissa – viimeksi vastaavaa tapahtunut 18 vuotta sitten",
+   "s": "Emil Larmi kertoi aeimmin ärsyyntyneensä siitä, ettei saanut mahdollisuutta maalintekoon. Lauantaina maali viimein syntyi.",
+   "img": "https://img.img-cdn.yle.fi/crop_extract,w_6086,h_3423,x_0,y_0/crop_fill,w_1200,h_628/f_auto/39-17482166b1509a7e20c0/1796540924"
   },
   {
    "id": 2811415106,
@@ -61,54 +111,44 @@
    "img": "https://images.sanoma-sndp.fi/324803ec5997db439de58159db20b182/normal/1440.jpg"
   },
   {
-   "id": 3148262391,
-   "c": "top",
-   "src": "Yle Uutiset",
-   "u": "https://yle.fi/a/74-20010573?origin=rss",
-   "m": "28.12. 13:21",
-   "t": "EU: Venäjän viimeaikaiset iskut Ukrainassa voivat olla sotarikoksia",
-   "s": "Seuraamme tuoreimpia tietoja Venäjän hyökkäyksestä Ukrainaan tässä päivittyvässä jutussa.",
-   "img": "https://img.img-cdn.yle.fi/crop_fill,w_1200,h_628/f_auto/13-1-78910836-1796458827405"
-  },
-  {
-   "id": 3286518151,
+   "id": 1814614453,
    "c": "top",
    "src": "Ilta-Sanomat",
-   "u": "https://www.is.fi/ulkomaat/art-2000012460033.html",
-   "m": "6.12. 01:53",
-   "t": "Näin Nidal Hasanin poikkeuksellinen teloitus eteni",
-   "s": "Yhdysvaltain armeijan entinen psykiatri teloitettiin ampumalla. Yhdysvaltain presidentti Trump kuvaili teloitusta tuoreeltaan oikeuden toteutumisena.",
-   "img": "https://images.sanoma-sndp.fi/9108779c47fecc8d19109e443b17f221/normal/1440.jpg"
+   "u": "https://www.is.fi/kotimaa/art-2000012457793.html",
+   "m": "6.12. 11:00",
+   "t": "Elleniä, 44, huvittaa itsenäisyys­päivän perinne: ”Suomalaiset ovat niin hauskoja...”",
+   "s": "Maahanmuuttajat kertovat, mikä Suomessa ihastuttaa ja ihmetyttää.",
+   "img": "https://images.sanoma-sndp.fi/237df4392b37024f322f9ac70318c491/normal/1440.jpg"
   },
   {
-   "id": 1150482067,
+   "id": 1749880606,
    "c": "top",
    "src": "Iltalehti",
-   "u": "https://www.iltalehti.fi/ulkomaat/a/2144445c-fb28-4e72-a975-9fdee4bfea1a?utm_source=rss",
-   "m": "6.12. 01:11",
-   "t": "Luigi Mangione: \"En ole sankari\"",
-   "s": "UnitedHealthcare-johtajan ampunut Luigi Mangione sanoo, ettei hänen tekonsa ollut sankarillinen. Murhasta syytetty Luigi Mangione ei halua, että hänen tekoaan ihannoidaan. 28-vuotias…",
-   "img": "https://img.ilcdn.fi/RLkVOqJ9rAsvwz3I1CMimVl0PzM=/1024x640/top/img-s3.ilcdn.fi/27f62a0031b3faec429a59c672589499121ab20bda74a2811d6f22b9fd15b4f3.jpg"
+   "u": "https://www.iltalehti.fi/kotimaa/a/103bf3b9-bbe8-4305-ae13-e8e0152c9ef0?utm_source=rss",
+   "m": "6.12. 08:47",
+   "t": "Näillä sanoilla Stubb muisti sodassa kaatuneita – IL seuraa juhlapäivää",
+   "s": "Iltalehti seuraa itsenäisyyspäivän tapahtumia tässä artikkelissa. Itsenäinen Suomi täyttää tänään 109 vuotta. Iltalehti seuraa päivän tapahtumia tässä artikkelissa.",
+   "img": "https://img.ilcdn.fi/6iQmaPRWZMchfi4lKZyJpvrEUR8=/1024x640/top/img-s3.ilcdn.fi/ad1ec941d8901dcb606377661d28406f3edd2f5c9a9c4e37a5cf7b1408fc1627.jpg"
   },
   {
-   "id": 1555710845,
+   "id": 494426097,
    "c": "popular",
    "src": "Yle Uutiset",
-   "u": "https://yle.fi/a/74-20260335?origin=rss",
-   "m": "5.12. 17:04",
-   "t": "Suomalainen Eino Korkala suunnitteli fontin, jota tekoäly ei pysty lukemaan",
-   "s": "Fontti kehitettiin vastauksena huoleen, että tekstejä käytetään luvatta tekoälyn kouluttamiseen.",
-   "img": "https://img.img-cdn.yle.fi/crop_extract,w_1453,h_818,x_0,y_0/crop_fill,w_1200,h_628/f_auto/39-17473806b1152b34ea79/1796297452"
+   "u": "https://yle.fi/a/74-20260804?origin=rss",
+   "m": "5.12. 21:20",
+   "t": "”Jymäkät tunnusmerkistöt” – oikeusoppinut avaa Karfin perheen tapauksen rikosnimikkeitä",
+   "s": "Rikosoikeuden apulaisprofessori Tatu Hyttinen arvioi Karfien tapausta Ylelle yleisellä tasolla.",
+   "img": "https://img.img-cdn.yle.fi/crop_extract,w_4752,h_2673,x_0,y_99/crop_fill,w_1200,h_628/f_auto/39-17480286b12db8cebbbc/1796398604"
   },
   {
-   "id": 2893658526,
+   "id": 1093811044,
    "c": "sport",
    "src": "Yle Urheilu",
-   "u": "https://yle.fi/a/74-20260813?origin=rss",
-   "m": "5.12. 21:37",
-   "t": "Helmareiden MM-haaveet kaatuivat Italian illassa – toinen jakso alkoi karmeasti",
-   "s": "Suomen naisten jalkapallomaajoukkue kohtasi Italian Tarantossa MM-jatkokarsintaottelussa. Yle seurasi ottelua tässä artikkelissa.",
-   "img": "https://img.img-cdn.yle.fi/crop_extract,w_5084,h_2859,x_0,y_476/crop_fill,w_1200,h_628/f_auto/39-17481976b1495ff5ccef/1796511251"
+   "u": "https://yle.fi/a/74-20260830?origin=rss",
+   "m": "6.12. 08:13",
+   "t": "Ronny Brännkärr rikkoi Jani Sievisen Suomen ennätyksen",
+   "s": "Ronny Brännkärrin saldo lyhyen radan MM-kisoista oli kolme Suomen ennätystä.",
+   "img": "https://img.img-cdn.yle.fi/crop_extract,w_4671,h_2627,x_0,y_0/crop_fill,w_1200,h_628/f_auto/39-17459826b0e71a8d54bc/1796108772"
   },
   {
    "id": 2627198578,
@@ -121,44 +161,54 @@
    "img": "https://images.sanoma-sndp.fi/6b8f34be05f550bad5949be08202e51f/normal/1440.jpg"
   },
   {
-   "id": 2410163237,
+   "id": 904890636,
+   "c": "top",
+   "src": "Yle Uutiset",
+   "u": "https://yle.fi/a/74-20259147?origin=rss",
+   "m": "6.12. 11:02",
+   "t": "Ihmistä kuvattiin ilman lupaa ja video ladattiin Tiktokiin – poliisilla jo useita rikostutkintoja älylaseista",
+   "s": "Poliisi tutkii tällä hetkellä ainakin seitsemää älylasien käyttöön liittyvää epäiltyä rikosta Suomessa.",
+   "img": "https://img.img-cdn.yle.fi/crop_extract,w_6182,h_3472,x_0,y_0/crop_fill,w_1200,h_628/f_auto/39-16746416a50ff81054cd/1783693780"
+  },
+  {
+   "id": 1108941571,
    "c": "top",
    "src": "Ilta-Sanomat",
-   "u": "https://www.is.fi/nhl/art-2000012460040.html",
-   "m": "6.12. 01:30",
-   "t": "Järjetön nöyryytys NHL:ssä – kriisijoukkue takoi 10 maalia, valmentaja heitettiin ulos",
-   "s": "Calgary romahti kotikaukalossaan.",
-   "img": "https://images.sanoma-sndp.fi/fd361a64354b765c25b4c90f3c9bd4cc/normal/1440.jpg"
+   "u": "https://www.is.fi/viihde/art-2000012427843.html",
+   "m": "6.12. 11:00",
+   "t": "Nyt tulee helppo visa Suomen historiasta! Jos et saa vähintään puolia oikein, on syytä huolestua",
+   "s": "Tässä Ilta-Sanomien visassa kaikkien suomalaisten pitäisi pärjätä.",
+   "img": "https://images.sanoma-sndp.fi/ddaec7887312354254b6769ce5570dd1/normal/1440.jpg"
   },
   {
-   "id": 1650619883,
+   "id": 74493507,
    "c": "top",
    "src": "Iltalehti",
-   "u": "https://www.iltalehti.fi/ulkomaat/a/50da3e23-ca33-4304-9532-8e6722702f5c?utm_source=rss",
-   "m": "5.12. 21:25",
-   "t": "Nidal Hasan on kuollut – Media: Teloitus kuvattiin somejulkaisua varten",
-   "s": "USA:n armeija teloitti ihmisen ampumalla ensi kertaa yli 80 vuoteen. CBS Newsin lähteiden mukaan sotilaita käskettiin kuvaamaan teloitusta somejulkaisua varten eri kuvakulmista…",
-   "img": "https://img.ilcdn.fi/GeJ2c7jJRXD4l9aLxE9xAxIcb9U=/1024x640/top/img-s3.ilcdn.fi/0a6e2f1af650c5cf73c04f89608135e9a34548d3f80dfde6bf51705ebde4d021.jpg"
+   "u": "https://www.iltalehti.fi/kotimaa/a/b633e8b8-0834-4477-9729-3c576642eeb4?utm_source=rss",
+   "m": "6.12. 10:30",
+   "t": "Berka liikkuu ulkona kaasu­naamarissa – Voi joutua muutoin jopa sairaalaan: Syy on arkinen",
+   "s": "Tavallinen hajuvesi tai huuhteluaine voi aiheuttaa tuoksuherkälle hengenahdistusta ja jopa viedä päivystykseen. Hengitys rohisee, ääni katoaa, kieli turpoaa, ja tajunta alkaa hämärtyä. Muun…",
+   "img": "https://img.ilcdn.fi/-LdlzNA7AJNBYyFPwrZ1AVriaiw=/1024x640/top/img-s3.ilcdn.fi/8cc44abaa36a59567964783b353375495db3f8672fba5ca3124adbd3edc454fd.jpg"
   },
   {
-   "id": 3079038774,
+   "id": 2624698189,
    "c": "popular",
    "src": "Yle Uutiset",
-   "u": "https://yle.fi/a/74-20260660?origin=rss",
-   "m": "5.12. 15:53",
-   "t": "Kreatiini sai hiiret käyttäytymään maanisesti – tutkijat löysivät yhteyden myös ihmisillä",
-   "s": "Tutkijat havaitsivat, että aivojen ulkopuolella esiintyvät kohonneet kreatiinipitoisuudet ovat yhteydessä kaksisuuntaiseen mielialahäiriöön.",
-   "img": "https://img.img-cdn.yle.fi/crop_extract,w_6720,h_3780,x_0,y_261/crop_fill,w_1200,h_628/f_auto/39-163530969f2f66ab87cb/1777530544"
+   "u": "https://yle.fi/a/74-20253870?origin=rss",
+   "m": "6.12. 06:12",
+   "t": "Monelta Linnan juhlat alkavat? Tässä kaikki itsenäisyyspäivän juhlinnan tärkeät aikataulut",
+   "s": "Yle näyttää aamusta iltaan itsenäisyyspäivän juhlallisuuksia. Tämän jutun avulla pääset niistä kärryille.",
+   "img": "https://img.img-cdn.yle.fi/crop_extract,w_3983,h_2240,x_0,y_203/crop_fill,w_1200,h_628/f_auto/39-156544369344066def1a/1765032255"
   },
   {
-   "id": 159154427,
+   "id": 2007224288,
    "c": "sport",
    "src": "Yle Urheilu",
-   "u": "https://yle.fi/a/74-20260811?origin=rss",
-   "m": "5.12. 21:28",
-   "t": "Latvialaishyökkääjän tehotahti jatkui, kun HPK peittosi Tapparan",
-   "s": "Kärpät palasi voittojen tielle, KooKoon synkeydelle jatkoa.",
-   "img": "https://img.img-cdn.yle.fi/crop_extract,w_6144,h_3456,x_0,y_329/crop_fill,w_1200,h_628/f_auto/39-17481826b14657c43a8a/1796498851"
+   "u": "https://yle.fi/a/74-20260822?origin=rss",
+   "m": "6.12. 08:01",
+   "t": "Helmarit suorasanaisina MM-unelman tuhoutumisesta – asiantuntijalta yksi kysymys, joka määrittää päävalmentajan jatkon",
+   "s": "Lauantai-illan ottelun jälkeen Ylen studiossa puitiin Italian kovaa oppituntia Helmareille sekä päävalmentaja Marko Salorannan jatkoa.",
+   "img": "https://img.img-cdn.yle.fi/crop_extract,w_3450,h_1940,x_0,y_77/crop_fill,w_1200,h_628/f_auto/39-17482026b14b5655d961/1796519314"
   },
   {
    "id": 749123425,
@@ -171,54 +221,54 @@
    "img": "https://images.sanoma-sndp.fi/0a07b30d2131c9e9af609c605290a863/normal/1440.jpg"
   },
   {
-   "id": 338178284,
+   "id": 1476333018,
    "c": "top",
    "src": "Yle Uutiset",
-   "u": "https://yle.fi/a/74-20212869?origin=rss",
-   "m": "28.2. 09:17",
-   "t": "Mediat: Omat joukot saattoivat ampua alas Yhdysvaltain F-16-hävittäjän",
-   "s": "Yle seuraa Lähi-idän tilannetta tässä päivittyvässä artikkelissa.",
-   "img": "https://img.img-cdn.yle.fi/crop_extract,w_799,h_449,x_0,y_86/crop_fill,w_1200,h_628/f_auto/39-1191977653b504e0b0a8/1716879613"
+   "u": "https://yle.fi/a/74-20253353?origin=rss",
+   "m": "6.12. 08:56",
+   "t": "Helena ja Roosa Miikkulainen kävivät armeijan ja haluavat kaikille yhteiset kutsunnat",
+   "s": "Puolustusvoimien reservi uhkaa pienentyä, sillä armeijaan menevien joukko kutistuu. Joensuulaiset Helena ja Roosa Miikkulainen haluavat lisää naisia armeijaan.",
+   "img": "https://img.img-cdn.yle.fi/crop_extract,w_5312,h_2988,x_16,y_598/crop_fill,w_1200,h_628/f_auto/39-17471456b111df9bcbd4/1796284444"
   },
   {
-   "id": 2316805816,
+   "id": 636460633,
    "c": "top",
    "src": "Ilta-Sanomat",
-   "u": "https://www.is.fi/jalkapallo/art-2000012459967.html",
-   "m": "6.12. 00:03",
-   "t": "Suomelle jääkylmää kyytiä Italiassa – MM-kisahaaveet murskaksi",
-   "s": "Helmarit jäi jalkapallon MM-kisojen ulkopuolelle.",
-   "img": "https://images.sanoma-sndp.fi/15e1bc54e88203b8e33d1c571293be1c/normal/1440.jpg"
+   "u": "https://www.is.fi/tampereen-seutu/art-2000012460192.html",
+   "m": "6.12. 10:38",
+   "t": "Henkilö­auto pyörähti katon kautta ympäri – pelastus­laitos varoittaa ”äärimmäisestä liukkaudesta”",
+   "s": "Pelastuslaitos sai samalle tielle kaksi tehtävää viiden minuutin sisällä.",
+   "img": "https://www.is.fi/og-1920x1920.png"
   },
   {
-   "id": 4220975565,
+   "id": 1341128087,
    "c": "top",
    "src": "Iltalehti",
-   "u": "https://www.iltalehti.fi/ulkomaat/a/eb6eadb6-141d-4420-943e-8a8490ebc6ea?utm_source=rss",
-   "m": "28.2. 08:24",
-   "t": "Beirut palaa: Leviääkö Iranin sota entisestään? – IL seuraa",
-   "s": "Iltalehti seuraa Iranin sotaa ja sen seurauksia hetki hetkeltä. Yhdysvallat ja Israel hyökkäsivät Iraniin helmikuun 28. päivänä tappaen maan ylimmän johtajan Ali Khamenein. Israelin joukot…",
-   "img": "https://img.ilcdn.fi/qnzpMwEMaOZgkt1hujepRyNuxjw=/1024x640/top/img-s3.ilcdn.fi/6b4dbb3d6c0de945755837785695c421e5c83e043e03114c474621452670ff15.png"
+   "u": "https://www.iltalehti.fi/kotimaa/a/b38a60b1-081f-4c4a-a6cb-636ac0f19a91?utm_source=rss",
+   "m": "5.12. 22:27",
+   "t": "Historiallinen tilanne Lotossa",
+   "s": "Lotossa oli lauantaina jaossa 15 miljoonaa euroa. Ensi viikolla potti kohoaa ennätyslukemiin. Lauantai-illan Loton oikea rivi on 7, 18, 25, 27, 29, 31, 35. Lisänumeroksi arvottiin 19 ja…",
+   "img": "https://img.ilcdn.fi/a9ho5R29jkSZpV0wBSsCHXrWdJw=/1024x640/top/img-s3.ilcdn.fi/c87c6c885436c359c731a18e0a94cef6d437dd7e524835a3d089ad6aad1204e8.jpg"
   },
   {
-   "id": 4279113912,
+   "id": 3533767035,
    "c": "popular",
    "src": "Yle Uutiset",
-   "u": "https://yle.fi/a/74-20260805?origin=rss",
-   "m": "5.12. 20:01",
-   "t": "Kryptovaluutta Bitcoinin arvo romahti",
-   "s": "",
-   "img": "https://img.img-cdn.yle.fi/crop_extract,w_4320,h_2430,x_0,y_36/crop_fill,w_1200,h_628/f_auto/39-17481856b146baf1c086/1796500473"
+   "u": "https://yle.fi/a/74-20260816?origin=rss",
+   "m": "6.12. 00:34",
+   "t": "Venäjän drooni iski joulukuusen luokse kerääntyneeseen väkijoukkoon Ukrainassa",
+   "s": "Ilmeisesti Donald Trumpia näpäyttäen Zelenskyi totesi joidenkin kutsuvan venäläisiä ”ystäviksi” samalla, kun nämä suuntaavat aseensa lapsiin.",
+   "img": "https://img.img-cdn.yle.fi/crop_fill,w_1200,h_628/f_auto/39-12692236617e49e05397"
   },
   {
-   "id": 943140852,
+   "id": 3328484410,
    "c": "sport",
    "src": "Yle Urheilu",
-   "u": "https://yle.fi/a/74-20260787?origin=rss",
-   "m": "5.12. 21:13",
-   "t": "Kommentti: Suomen ”yleisavain” Oskari Heikkilä näpäytti epäilijöitään Sveitsi-voitossa",
-   "s": "Suomen salibandymaajoukkueen valmennus on löytänyt kauan kaivatun kolmoskentällisen, kirjoittaa toimittaja Jaakko Servo.",
-   "img": "https://img.img-cdn.yle.fi/crop_extract,w_5769,h_3245,x_0,y_300/crop_fill,w_1200,h_628/f_auto/39-17481746b145b7ce8a7b/1796496300"
+   "u": "https://yle.fi/a/74-20260828?origin=rss",
+   "m": "6.12. 07:07",
+   "t": "Artturi Lehkonen teki maalillaan suomalaishistoriaa – Sebastian Aho jatkoi pistetehtailuaan",
+   "s": "Artturi Lehkonen osui Coloradon voitossa ja nousi Teemu Selänteen, Patrik Laineen ja Mikko Rantasen rinnalle.",
+   "img": "https://img.img-cdn.yle.fi/crop_extract,w_3837,h_2158,x_0,y_83/crop_fill,w_1200,h_628/f_auto/39-17482056b14e5610cb73/1796531636"
   },
   {
    "id": 1762882264,
@@ -231,54 +281,44 @@
    "img": "https://images.sanoma-sndp.fi/ea27f766247ed6a526803caa05d23c70/normal/1440.jpg"
   },
   {
-   "id": 3472980375,
-   "c": "top",
-   "src": "Yle Uutiset",
-   "u": "https://yle.fi/a/74-20260812?origin=rss",
-   "m": "5.12. 21:27",
-   "t": "Fort Hoodin joukkoampuja on teloitettu Yhdysvalloissa",
-   "s": "",
-   "img": "https://img.img-cdn.yle.fi/crop_extract,w_1000,h_562,x_0,y_35/crop_fill,w_1200,h_628/f_auto/39-17480706b1323ea72580/1796416627"
-  },
-  {
-   "id": 1299018538,
+   "id": 1395623616,
    "c": "top",
    "src": "Ilta-Sanomat",
-   "u": "https://www.is.fi/pelaaminen/art-2000012456547.html",
-   "m": "5.12. 23:26",
-   "t": "GTA VI:n rajut videot leviävät somessa – yhtä katsottu 29 miljoonaa kertaa",
-   "s": "GTA VI -pelistä julkaistut erittäin väkivaltaiset videot herättävät voimakkaita reaktioita sosiaalisessa mediassa.",
-   "img": "https://images.sanoma-sndp.fi/17df50615e5d90a48c1d43509a6bb892/normal/1440.jpg"
+   "u": "https://www.is.fi/terveys/art-2000012458115.html",
+   "m": "6.12. 10:30",
+   "t": "Tämä outo oire kasvoissa voi olla aivo­infarktin hälytys­merkki",
+   "s": "Nämä oireet pitää ottaa heti vakavasti.",
+   "img": "https://images.sanoma-sndp.fi/df6fe3c06eebb3ab58adc0f9877700f2/normal/1440.jpg"
   },
   {
-   "id": 3578502847,
+   "id": 3471582289,
    "c": "top",
    "src": "Iltalehti",
-   "u": "https://www.iltalehti.fi/ulkomaat/a/74525e45-fab4-433e-a554-d1c8f1414bec?utm_source=rss",
-   "m": "5.12. 23:39",
-   "t": "Venäjältä hyytävä ehdotus USA:lle",
-   "s": "Tähän artikkeliin on koottu Ukrainan sodan keskeisimmät tapahtumat lauantailta 5. joulukuuta 2026. Kyseessä on sodan 1 746. päivä. Venäjän ydinenergiafirma Rosatomin pääjohtaja Aleksei…",
-   "img": "https://img.ilcdn.fi/JqcCTikhNBA651OtbDIBQXSfqkY=/1024x640/top/img-s3.ilcdn.fi/614156748db7f191e66bb2b391ebbb6e3a5105ea747b8f109d62089ee6bc2f6a.jpg"
+   "u": "https://www.iltalehti.fi/kotimaa/a/e7caaa6a-f211-4f6b-b871-f14b156503d5?utm_source=rss",
+   "m": "6.12. 10:17",
+   "t": "Itsenäisyys­päivän vaikea Suomi-visa: Montako saat oikein?",
+   "s": "Oletko suomalaisuuden tarkkasilmäisin tietäjä? Suomi on jo 109-vuotias! Pitkään historiaamme on mahtunut yhtä sun toista, mutta mitä kaikkea todella tiedät maastamme? Sen voit selvittää 15…",
+   "img": "https://img.ilcdn.fi/YbYz_urMtjbY6SmxE_uBWvIw6Vw=/1024x640/top/img-s3.ilcdn.fi/93d0aa45f5c74c26b38ad6e10d4cd23da9adba7ddd64e50a39e114d684dc17fb.jpg"
   },
   {
-   "id": 2793319724,
+   "id": 3079038774,
    "c": "popular",
    "src": "Yle Uutiset",
-   "u": "https://yle.fi/a/74-20254885?origin=rss",
-   "m": "4.12. 17:30",
-   "t": "”Tämä pitää minut hengissä”, sanoo jyväskyläläinen Taavi Luomajoki, 23, jonka laukussa on harvinainen avain",
-   "s": "Jyväskylässä 30 nuorella aikuisella on oma avain nuortentalo Katutasoon. Heille tila on turvapaikka.",
-   "img": "https://img.img-cdn.yle.fi/crop_extract,w_4499,h_2530,x_0,y_195/crop_fill,w_1200,h_628/f_auto/39-17450626b099954ac83e/1795794316"
+   "u": "https://yle.fi/a/74-20260660?origin=rss",
+   "m": "5.12. 15:53",
+   "t": "Kreatiini sai hiiret käyttäytymään maanisesti – tutkijat löysivät yhteyden myös ihmisillä",
+   "s": "Tutkijat havaitsivat, että aivojen ulkopuolella esiintyvät kohonneet kreatiinipitoisuudet ovat yhteydessä kaksisuuntaiseen mielialahäiriöön.",
+   "img": "https://img.img-cdn.yle.fi/crop_extract,w_6720,h_3780,x_0,y_261/crop_fill,w_1200,h_628/f_auto/39-163530969f2f66ab87cb/1777530544"
   },
   {
-   "id": 1154260924,
+   "id": 3121034895,
    "c": "sport",
    "src": "Yle Urheilu",
-   "u": "https://yle.fi/a/74-20260809?origin=rss",
-   "m": "5.12. 20:53",
-   "t": "Manchester United voitti vihdoin Mauricio Pochettinon alaisuudessa",
-   "s": "Manchester Unitedin ja Coventryn välinen ottelu viivästyi 95 minuutilla Unitedin kannattajien protestoinnin takia.",
-   "img": "https://img.img-cdn.yle.fi/crop_extract,w_6144,h_3456,x_0,y_107/crop_fill,w_1200,h_628/f_auto/39-17481756b145d3472b98/1796496746"
+   "u": "https://yle.fi/a/74-20260556?origin=rss",
+   "m": "6.12. 07:00",
+   "t": "Juuso Aholan vauhti on jotain epätavallista – Suomen päävalmentaja: ”Ei pitäisi periaatteessa olla edes mahdollista”",
+   "s": "Suomen salibandymaajoukkueen hyökkääjä Juuso Ahola kertoo, ettei hän ole vielä saavuttanut nopeutensa ylärajaa.",
+   "img": "https://img.img-cdn.yle.fi/crop_extract,w_3936,h_2214,x_32,y_0/crop_fill,w_1200,h_628/f_auto/39-17480936b13bccaa234f/1796455709"
   },
   {
    "id": 2468767781,
@@ -289,58 +329,18 @@
    "t": "Postin työntekijä kertoo yhden vinkin jokaiselle paketin lähettäjälle",
    "s": "Postin joulusesonki työllistää satoja kausityöntekijöitä. Christopher Ekblom kertoo viihtyvänsä työssään.",
    "img": "https://images.sanoma-sndp.fi/3ed1b6ca60b4a72e821e0107b0c022b0/normal/1440.jpg"
-  },
-  {
-   "id": 843857882,
-   "c": "top",
-   "src": "Ilta-Sanomat",
-   "u": "https://www.is.fi/nhl/art-2000012459882.html",
-   "m": "5.12. 23:03",
-   "t": "Oliver Kapanen upotti Aleksander Barkovin Floridan – upea hetki ottelun jälkeen Montrealissa",
-   "s": "Florida ja Montreal ottivat yhteen parhaaseen katseluaikaan.",
-   "img": "https://images.sanoma-sndp.fi/e22e7f507760e3264982d816d58c0773/normal/1440.jpg"
-  },
-  {
-   "id": 1528611047,
-   "c": "top",
-   "src": "Iltalehti",
-   "u": "https://www.iltalehti.fi/ulkomaat/a/8e81e012-0051-4cf5-9113-8a2e6d09e9e5?utm_source=rss",
-   "m": "5.12. 22:57",
-   "t": "332-metrisen sillan 70 v vanha rakenne petti yllättäen – 100 tonnin rekan kuljettaja koki Ruotsissa kauhun hetkiä",
-   "s": "Ruotsissa sillan kansi nousi yllättäen puoli metriä ilmaan kesken raskaan puoliperävaunulavetin ylityksen. Nyt tapahtuman syystä on saatu tarkempaa tietoa. Pohjois-Ruotsissa sijaitsevan…",
-   "img": "https://img.ilcdn.fi/Bmoo61ePf_rArOyzgyR7YMZS_HE=/1024x640/top/img-s3.ilcdn.fi/cdf3f1c8a201172651f7af7e67dc56c756d42f5ee7c9c085c9d068cf8dbab298.jpg"
-  },
-  {
-   "id": 2005773751,
-   "c": "sport",
-   "src": "Yle Urheilu",
-   "u": "https://yle.fi/a/74-20260807?origin=rss",
-   "m": "5.12. 20:32",
-   "t": "Abdul Husseinille toinen peräkkäinen voitto UFC:ssä",
-   "s": "Suomalaisvapaaottelija vei voiton espanjalaisesta Hecher Sosasta pistein.",
-   "img": "https://img.img-cdn.yle.fi/crop_extract,w_4619,h_2598,x_138,y_191/crop_fill,w_1200,h_628/f_auto/39-17481736b14587c1b362/1796495547"
-  },
-  {
-   "id": 1946904863,
-   "c": "economy",
-   "src": "Ilta-Sanomat",
-   "u": "https://www.is.fi/taloussanomat/art-2000012434059.html",
-   "m": "5.12. 09:00",
-   "t": "Eläkevakuutuksen irti­sanomisessa piilee veroyllätys – pankkikin hämmästyi",
-   "s": "Vapaaehtoisten eläkevakuutusten verovähennys­oikeuden poistuminen on saanut säästäjiä harkitsemaan vakuutustensa irtisanomista. Osa on kuitenkin törmännyt yllättävään verotulkintaan…",
-   "img": "https://images.sanoma-sndp.fi/278ef5fd0104f2e99691d2990c21a3a8/normal/1440.jpg"
   }
  ],
  "en": [
   {
-   "id": 4243620554,
+   "id": 1483104645,
    "c": "world",
    "src": "BBC News",
-   "u": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-   "m": "5.12. 23:48",
-   "t": "US military executes Fort Hood attacker by firing squad",
-   "s": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg"
+   "u": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+   "m": "6.12. 11:12",
+   "t": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+   "s": "Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/faf1/live/bcfd03b0-f14d-11f1-9170-c12af563799c.jpg"
   },
   {
    "id": 2801007500,
@@ -353,34 +353,34 @@
    "img": "https://i.guim.co.uk/img/media/25baeec4fecadd21c242ea5a6631fb74e459694b/408_0_2915_2333/master/2915.jpg?width=140&quality=85&auto=format&fit=max&s=ad03db6240481dda6fc5e1be43e6a621"
   },
   {
-   "id": 4083382962,
+   "id": 2715959471,
    "c": "world",
    "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss",
-   "m": "6.12. 02:21",
-   "t": "Cars swept away as floods devastate Portugal’s Azores",
-   "s": "Floodwaters swept cars through the streets of Portugal’s Sao Miguel Island after torrential rain battered the Azores.",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-00.17.29-1796516353.png?resize=1200%2C675"
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/6/witnesses-describe-surreal-near-silent-execution-of-fort-hood-gunman?traffic_source=rss",
+   "m": "6.12. 11:03",
+   "t": "Witnesses describe ‘surreal’ near-silent execution of Fort Hood gunman",
+   "s": "Two journalists attended the execution of Fort Hood shooter Nidal Hasan, describing it as a 'surreal' near-silent event.",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796547848.jpg?resize=1920%2C1080&quality=80"
   },
   {
-   "id": 1794601100,
+   "id": 1421401367,
    "c": "world",
    "src": "NPR",
-   "u": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
-   "m": "6.12. 02:28",
-   "t": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
-   "s": "President Trump called the decision to remove the movie's star name from the Orange County airport \"terrible.\"",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3400x1727+0+0/resize/3400x1727!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F60%2F9d%2F36c9e8db44af8ae4dc9e9f61841a%2Fgettyimages-1033401748.jpg"
+   "u": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+   "m": "6.12. 10:53",
+   "t": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+   "s": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South…",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3547x2364+0+0/resize/3547x2364!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff3%2F3a%2Ffd451eab4565afab28d61068fe83%2Fap26340224314247.jpg"
   },
   {
-   "id": 1172337494,
+   "id": 199730021,
    "c": "world",
    "src": "BBC News",
-   "u": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-   "m": "6.12. 01:09",
-   "t": "Three foreigners among eight killed in militant attack on Pakistan mine",
-   "s": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
+   "u": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+   "m": "6.12. 11:08",
+   "t": "Hamas military chief killed in overnight Gaza strike, says IDF",
+   "s": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/097e/live/2a050c00-f144-11f1-a241-ff45795296e4.jpg"
   },
   {
    "id": 3692792816,
@@ -393,34 +393,34 @@
    "img": "https://i.guim.co.uk/img/media/939cd5976aca74143903331f81b3b55a06f4b670/0_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=dfdd8291d3169a995f8cbf6dc2c5ed78"
   },
   {
-   "id": 3664517492,
+   "id": 2983837348,
    "c": "world",
    "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
-   "m": "6.12. 02:00",
-   "t": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
-   "s": "Hezbollah says its supporters will continue protests against decision to send a weapons case to country's highest court.",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b14aa6264f0-1796516450_bad442-1796518274.jpg?resize=1200%2C630&quality=80"
+   "u": "https://www.aljazeera.com/features/2026/12/6/they-know-its-racist-netherlands-black-pete-tradition-on-its-way-out?traffic_source=rss",
+   "m": "6.12. 10:28",
+   "t": "‘They know it’s racist’: Netherlands’ Black Pete tradition on its way out",
+   "s": "The racist depiction of St Nicholas's aide has long been a Dutch staple. That is now changing.",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP20341517060767-1796540001.jpg?resize=1920%2C1440"
   },
   {
-   "id": 1307381099,
+   "id": 1794601100,
    "c": "world",
    "src": "NPR",
-   "u": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
-   "m": "6.12. 00:48",
-   "t": "Young Nigerians going off campus and getting online as social media industry booms",
-   "s": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
-   "img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6035811"
+   "u": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
+   "m": "6.12. 02:28",
+   "t": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
+   "s": "President Trump called the decision to remove the movie's star name from the Orange County airport \"terrible.\"",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3400x1727+0+0/resize/3400x1727!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F60%2F9d%2F36c9e8db44af8ae4dc9e9f61841a%2Fgettyimages-1033401748.jpg"
   },
   {
-   "id": 1863383437,
+   "id": 4243620554,
    "c": "world",
    "src": "BBC News",
-   "u": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-   "m": "5.12. 12:04",
-   "t": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-   "s": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg"
+   "u": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+   "m": "5.12. 23:48",
+   "t": "US military executes Fort Hood attacker by firing squad",
+   "s": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg"
   },
   {
    "id": 2349986644,
@@ -433,34 +433,34 @@
    "img": "https://i.guim.co.uk/img/media/2927bda3936aef3cb13feb7f94e4beae2022d4e5/726_0_2774_2219/master/2774.jpg?width=140&quality=85&auto=format&fit=max&s=5b793c73b26162838344a374437108bc"
   },
   {
-   "id": 430410270,
+   "id": 1569778881,
    "c": "world",
    "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/full-stop-saves-palestine-action-protester-from-terrorism-arrest?traffic_source=rss",
-   "m": "6.12. 01:47",
-   "t": "Full stop saves Palestine Action protester from ‘terrorism’ arrest",
-   "s": "A UK police officer has told a protester that adding a full stop to a Palestine Action sign will prevent arrest.",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796514434.jpg?resize=1919%2C1080&quality=80"
+   "u": "https://www.aljazeera.com/sports/2026/12/6/david-benavidez-stops-michal-cieslak-to-win-wbc-cruiserweight-belt?traffic_source=rss",
+   "m": "6.12. 10:14",
+   "t": "David Benavidez stops Michal Cieslak to win WBC cruiserweight belt",
+   "s": "The win, Benavidez's 27th by knockout, improves his professional career record to 33-0.",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b14fffbcd3f-1796538363.jpg?resize=1920%2C1440"
   },
   {
-   "id": 3393775343,
+   "id": 1307381099,
    "c": "world",
    "src": "NPR",
-   "u": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
-   "m": "6.12. 00:01",
-   "t": "What you need to know about new White House press secretary Mike Waltz",
-   "s": "President Trump tapped the U.N. ambassador to fill a role that's been largely vacant since the summer. Waltz left his national security adviser post last year after the \"Signalgate\" scandal.",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7279x4853+0+0/resize/7279x4853!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe1%2F3f%2Ff20130ce4744bafe07642e4ef8ac%2Fap26339322517276.jpg"
+   "u": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
+   "m": "6.12. 00:48",
+   "t": "Young Nigerians going off campus and getting online as social media industry booms",
+   "s": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
+   "img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6035811"
   },
   {
-   "id": 4003239760,
+   "id": 3837801232,
    "c": "world",
    "src": "BBC News",
-   "u": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-   "m": "5.12. 22:46",
-   "t": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-   "s": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16da/live/a6fc9070-f0db-11f1-9e7a-2f3e6e7f1688.jpg"
+   "u": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+   "m": "6.12. 05:04",
+   "t": "Surfer dies in shark attack in eastern Australia",
+   "s": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5257/live/73600020-f113-11f1-89b1-c5570cfb5faa.jpg"
   },
   {
    "id": 2021242548,
@@ -473,34 +473,34 @@
    "img": "https://i.guim.co.uk/img/media/db28896c46b164521366125adf3b7baafbabdb1c/159_544_6092_4874/master/6092.jpg?width=140&quality=85&auto=format&fit=max&s=a9c9105bb7246019eecea9ceda4f30d0"
   },
   {
-   "id": 470486851,
+   "id": 500488059,
    "c": "world",
    "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss",
-   "m": "6.12. 01:39",
-   "t": "Bethlehem Christmas tree lights up during troubled times",
-   "s": "Bethlehem lit its Christmas tree in Manger Square for a second year since suspending festivities during the Gaza war.",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-23.36.27-1796513869.png?resize=1200%2C675"
+   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/6/mike-waltz-says-hell-be-a-blocker-tackler-fighter-as-white-house-press?traffic_source=rss",
+   "m": "6.12. 10:08",
+   "t": "Mike Waltz says he’ll be a ‘blocker, tackler, fighter’ as White House press",
+   "s": "Mike Waltz says he will be a ‘fighter’ for President Donald Trump as he prepares to become new White House",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796544422.jpg?resize=1620%2C1080&quality=80"
   },
   {
-   "id": 3543910341,
+   "id": 3393775343,
    "c": "world",
    "src": "NPR",
-   "u": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
-   "m": "5.12. 21:27",
-   "t": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
-   "s": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years.",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1501x1000+0+0/resize/1501x1000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff6%2F26%2F2c3ec260469890d54df65771e9d1%2Fap25342542479378.jpg"
+   "u": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
+   "m": "6.12. 00:01",
+   "t": "What you need to know about new White House press secretary Mike Waltz",
+   "s": "President Trump tapped the U.N. ambassador to fill a role that's been largely vacant since the summer. Waltz left his national security adviser post last year after the \"Signalgate\" scandal.",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7279x4853+0+0/resize/7279x4853!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe1%2F3f%2Ff20130ce4744bafe07642e4ef8ac%2Fap26339322517276.jpg"
   },
   {
-   "id": 3435465081,
+   "id": 1172337494,
    "c": "world",
    "src": "BBC News",
-   "u": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-   "m": "5.12. 21:04",
-   "t": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-   "s": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg"
+   "u": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "m": "6.12. 05:21",
+   "t": "Three foreigners among eight killed in militant attack on Pakistan mine",
+   "s": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
   },
   {
    "id": 3478940231,
@@ -513,34 +513,34 @@
    "img": "https://i.guim.co.uk/img/media/7f06549c266d5b302d168b57dc64604d8dae427a/295_14_2361_1888/master/2361.jpg?width=140&quality=85&auto=format&fit=max&s=102aec952785424068c68a70ba4dfd01"
   },
   {
-   "id": 994411845,
+   "id": 611017384,
    "c": "world",
    "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss",
-   "m": "6.12. 01:34",
-   "t": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
-   "s": "IRGC's naval forces say the vessels were transporting crude oil illicitly and using ‘unauthorised routes'.",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b148657-1796507223.jpg?resize=1920%2C1440"
+   "u": "https://www.aljazeera.com/sports/2026/12/6/womens-world-cup-england-lead-european-qualifiers-as-iceland-seal-debut?traffic_source=rss",
+   "m": "6.12. 09:15",
+   "t": "Women’s World Cup: England lead European qualifiers as Iceland seal debut",
+   "s": "European champions England beat Ukraine 3-0 while Ireland defeat Poland in front of a packed home crowd to seal a spot.",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261205__D9LM8ZA__v1__HighRes__FblEngUkrWomenWc2027-1796538892.jpg?resize=1920%2C1440"
   },
   {
-   "id": 2848185894,
+   "id": 3543910341,
    "c": "world",
    "src": "NPR",
-   "u": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
-   "m": "5.12. 20:25",
-   "t": "Trump pardons jazz singer Billie Holiday, dozens of others",
-   "s": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction.",
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2412x1809+0+597/resize/2412x1809!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcb%2F8f%2F165548294af6a5e89a65519c3775%2Fgettyimages-50994149.jpg"
+   "u": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
+   "m": "5.12. 21:27",
+   "t": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
+   "s": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years.",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1501x1000+0+0/resize/1501x1000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff6%2F26%2F2c3ec260469890d54df65771e9d1%2Fap25342542479378.jpg"
   },
   {
-   "id": 3228950261,
+   "id": 1863383437,
    "c": "world",
    "src": "BBC News",
-   "u": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-   "m": "5.12. 20:55",
-   "t": "Hezbollah says it is launching political movement to defend its existence",
-   "s": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464a/live/ddbe78a0-f0cf-11f1-a094-5fdc692f3e33.jpg"
+   "u": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+   "m": "5.12. 12:04",
+   "t": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+   "s": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg"
   },
   {
    "id": 2103759993,
@@ -553,24 +553,24 @@
    "img": "https://i.guim.co.uk/img/media/ffc7008d27ff90b12c66076f041a6ae1dc7cb443/64_0_1920_1536/master/1920.jpg?width=140&quality=85&auto=format&fit=max&s=a10eb51b470be4e974e79d990807f730"
   },
   {
-   "id": 767355315,
+   "id": 2227427549,
    "c": "world",
    "src": "Al Jazeera",
-   "u": "https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss",
-   "m": "6.12. 00:38",
-   "t": "How Google Maps is failing Palestinians",
-   "s": "Al Jazeera's Leila Warah explains how Google's mapping system is helping normalise Israel's occupation.",
-   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796510270.jpg?resize=1920%2C1080&quality=80"
+   "u": "https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life?traffic_source=rss",
+   "m": "6.12. 09:14",
+   "t": "Israeli settlers are targeting West Bank workers to cripple civilian life",
+   "s": "Settler pogroms on utility workers are affecting power and water services in the occupied West Bank.",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/Electricity-company-employee-Mujir-Odallah-has-sustained-fractures-and-bruises-following-an-assault-by-settlers-near-Ramallah.-Al-Jazeera-1796535617.jpeg?resize=1920%2C1440"
   },
   {
-   "id": 3411343824,
+   "id": 2848185894,
    "c": "world",
    "src": "NPR",
-   "u": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
-   "m": "5.12. 16:22",
-   "t": "Communities in Atlanta are still recovering from the storm that hit Florida's coast",
-   "s": "Inland communities far from the Florida coast are still recovering from flooding caused by Tropical Storm Debby.",
-   "img": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-5078415"
+   "u": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+   "m": "5.12. 20:25",
+   "t": "Trump pardons jazz singer Billie Holiday, dozens of others",
+   "s": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction.",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2412x1809+0+597/resize/2412x1809!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fcb%2F8f%2F165548294af6a5e89a65519c3775%2Fgettyimages-50994149.jpg"
   }
  ]
 }
